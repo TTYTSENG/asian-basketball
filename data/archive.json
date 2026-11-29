@@ -562639,6 +562639,5729 @@
       }
     }
   },
+  "plg:731": {
+    "league": "plg",
+    "id": "731",
+    "date": "2026-11-29",
+    "home": "領航猿",
+    "away": "獵鷹",
+    "score": [
+      98,
+      87
+    ],
+    "source": "https://pleagueofficial.com/game/731",
+    "time": "17:00",
+    "complete": true,
+    "players": {
+      "home": [
+        {
+          "id": "544",
+          "name": "史密斯",
+          "points": 22,
+          "fgm": 7,
+          "fga": 18,
+          "turnovers": 3,
+          "seconds": 2223,
+          "ftm": 7,
+          "fta": 8,
+          "assists": 4,
+          "rebounds": 13,
+          "steals": 3,
+          "blocks": 0,
+          "three_made": 1,
+          "three_attempted": 3
+        },
+        {
+          "id": "92",
+          "name": "譚傑龍",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 46,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "58",
+          "name": "關達祐",
+          "points": 8,
+          "fgm": 3,
+          "fga": 6,
+          "turnovers": 3,
+          "seconds": 2115,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 4,
+          "rebounds": 5,
+          "steals": 1,
+          "blocks": 0,
+          "three_made": 2,
+          "three_attempted": 2
+        },
+        {
+          "id": "438",
+          "name": "威希",
+          "points": 8,
+          "fgm": 1,
+          "fga": 8,
+          "turnovers": 1,
+          "seconds": 1369,
+          "ftm": 6,
+          "fta": 8,
+          "assists": 1,
+          "rebounds": 5,
+          "steals": 1,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 3
+        },
+        {
+          "id": "376",
+          "name": "劉承彥",
+          "points": 3,
+          "fgm": 1,
+          "fga": 2,
+          "turnovers": 1,
+          "seconds": 1307,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 1,
+          "blocks": 0,
+          "three_made": 1,
+          "three_attempted": 2
+        },
+        {
+          "id": "293",
+          "name": "丁恩迪",
+          "points": 0,
+          "fgm": 0,
+          "fga": 1,
+          "turnovers": 0,
+          "seconds": 294,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 2,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "294",
+          "name": "林洺威",
+          "points": 2,
+          "fgm": 1,
+          "fga": 2,
+          "turnovers": 1,
+          "seconds": 259,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "252",
+          "name": "伯朗",
+          "points": 17,
+          "fgm": 5,
+          "fga": 13,
+          "turnovers": 0,
+          "seconds": 2168,
+          "ftm": 5,
+          "fta": 6,
+          "assists": 2,
+          "rebounds": 5,
+          "steals": 1,
+          "blocks": 2,
+          "three_made": 2,
+          "three_attempted": 6
+        },
+        {
+          "id": "492",
+          "name": "陳將双",
+          "points": 21,
+          "fgm": 9,
+          "fga": 14,
+          "turnovers": 1,
+          "seconds": 2302,
+          "ftm": 3,
+          "fta": 4,
+          "assists": 7,
+          "rebounds": 7,
+          "steals": 1,
+          "blocks": 1,
+          "three_made": 0,
+          "three_attempted": 4
+        },
+        {
+          "id": "218",
+          "name": "李家慷",
+          "points": 17,
+          "fgm": 5,
+          "fga": 8,
+          "turnovers": 2,
+          "seconds": 2310,
+          "ftm": 4,
+          "fta": 5,
+          "assists": 2,
+          "rebounds": 3,
+          "steals": 2,
+          "blocks": 0,
+          "three_made": 3,
+          "three_attempted": 6
+        },
+        {
+          "id": "64",
+          "name": "林正",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 7,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "219",
+          "name": "陳昱瑞",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": null,
+          "three_attempted": null
+        }
+      ],
+      "away": [
+        {
+          "id": "444",
+          "name": "白薩",
+          "points": 4,
+          "fgm": 1,
+          "fga": 8,
+          "turnovers": 4,
+          "seconds": 1966,
+          "ftm": 2,
+          "fta": 2,
+          "assists": 7,
+          "rebounds": 4,
+          "steals": 4,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 5
+        },
+        {
+          "id": "84",
+          "name": "高國豪",
+          "points": 18,
+          "fgm": 7,
+          "fga": 16,
+          "turnovers": 2,
+          "seconds": 1959,
+          "ftm": 1,
+          "fta": 1,
+          "assists": 0,
+          "rebounds": 2,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 3,
+          "three_attempted": 7
+        },
+        {
+          "id": "530",
+          "name": "李盛新",
+          "points": 2,
+          "fgm": 1,
+          "fga": 5,
+          "turnovers": 1,
+          "seconds": 948,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 1,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 3
+        },
+        {
+          "id": "442",
+          "name": "谷毛唯嘉",
+          "points": 11,
+          "fgm": 4,
+          "fga": 12,
+          "turnovers": 4,
+          "seconds": 2101,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 4,
+          "rebounds": 2,
+          "steals": 2,
+          "blocks": 0,
+          "three_made": 3,
+          "three_attempted": 7
+        },
+        {
+          "id": "529",
+          "name": "霸而穩",
+          "points": 21,
+          "fgm": 9,
+          "fga": 14,
+          "turnovers": 3,
+          "seconds": 2727,
+          "ftm": 2,
+          "fta": 3,
+          "assists": 3,
+          "rebounds": 16,
+          "steals": 0,
+          "blocks": 4,
+          "three_made": 1,
+          "three_attempted": 1
+        },
+        {
+          "id": "270",
+          "name": "陳范柏彥",
+          "points": 8,
+          "fgm": 3,
+          "fga": 8,
+          "turnovers": 1,
+          "seconds": 1413,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 1,
+          "blocks": 0,
+          "three_made": 2,
+          "three_attempted": 5
+        },
+        {
+          "id": "378",
+          "name": "丹尼爾",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 153,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "380",
+          "name": "蘇培凱",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": null,
+          "three_attempted": null
+        },
+        {
+          "id": "531",
+          "name": "喬丹",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": null,
+          "three_attempted": null
+        },
+        {
+          "id": "443",
+          "name": "翟蒙",
+          "points": 21,
+          "fgm": 8,
+          "fga": 13,
+          "turnovers": 1,
+          "seconds": 2590,
+          "ftm": 2,
+          "fta": 2,
+          "assists": 3,
+          "rebounds": 6,
+          "steals": 2,
+          "blocks": 1,
+          "three_made": 3,
+          "three_attempted": 5
+        },
+        {
+          "id": "453",
+          "name": "种義仁",
+          "points": 2,
+          "fgm": 1,
+          "fga": 1,
+          "turnovers": 1,
+          "seconds": 543,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 2,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "499",
+          "name": "林宇謙",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": null,
+          "three_attempted": null
+        },
+        {
+          "id": "441",
+          "name": "張志豪",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "three_made": null,
+          "three_attempted": null
+        }
+      ]
+    },
+    "stats": {
+      "home": {
+        "points": 98,
+        "fgm": 32,
+        "fga": 72,
+        "turnovers": 13,
+        "ftm": 25,
+        "fta": 31,
+        "seconds": 14400,
+        "assists": 20,
+        "rebounds": 42,
+        "steals": 10,
+        "blocks": 3,
+        "three_made": 9,
+        "three_attempted": 26,
+        "offensive_rebounds": 16,
+        "defensive_rebounds": 32
+      },
+      "away": {
+        "points": 87,
+        "fgm": 34,
+        "fga": 77,
+        "turnovers": 17,
+        "ftm": 7,
+        "fta": 8,
+        "seconds": 14400,
+        "assists": 19,
+        "rebounds": 32,
+        "steals": 10,
+        "blocks": 5,
+        "three_made": 12,
+        "three_attempted": 33,
+        "offensive_rebounds": 12,
+        "defensive_rebounds": 28
+      }
+    },
+    "statsSource": "https://pleagueofficial.com/api/boxscore.preciser.php?id=731&away_tab=total&home_tab=total",
+    "events": [
+      {
+        "period": 1,
+        "sec": 711,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 711,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 707,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 707,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 691,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 691,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 669,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 669,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 661,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 661,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 643,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 643,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 622,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 622,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 602,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 602,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 597,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 597,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 578,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 558,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 558,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 545,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 545,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 539,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 522,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 522,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 508,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 508,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 508,
+        "side": "home",
+        "pid": "293",
+        "name": "丁恩迪",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 503,
+        "side": "home",
+        "pid": "293",
+        "name": "丁恩迪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 503,
+        "side": "home",
+        "pid": "293",
+        "name": "丁恩迪",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 501,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 501,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 501,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 501,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 497,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 497,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 485,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 462,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 462,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 441,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 441,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 426,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 426,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 426,
+        "side": "home",
+        "pid": "293",
+        "name": "丁恩迪",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 426,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 426,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 420,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 420,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 420,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 401,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 401,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 383,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 354,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 332,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 296,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 281,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 281,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 266,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 266,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 247,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 247,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 232,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 232,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 215,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 199,
+        "side": "home",
+        "pid": "92",
+        "name": "譚傑龍",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 184,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 184,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 169,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 169,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 168,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 168,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 165,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 165,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "away",
+        "pid": "378",
+        "name": "丹尼爾",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 153,
+        "side": "home",
+        "pid": "92",
+        "name": "譚傑龍",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 127,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 127,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 113,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 113,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 96,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 71,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 71,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 70,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 54,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 54,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 51,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 51,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 51,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 49,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 49,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 43,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 43,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 24,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 24,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 1,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 1,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "side": "away",
+        "pid": "378",
+        "name": "丹尼爾",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "378",
+        "name": "丹尼爾",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 720,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 707,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 707,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 681,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 659,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 640,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 640,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 625,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 625,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 624,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 624,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 623,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 606,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 586,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 586,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 577,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 577,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 568,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 568,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 553,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 553,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 553,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 553,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 543,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 543,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 532,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 514,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 514,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 514,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 500,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 485,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 485,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 483,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 483,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 483,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 458,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 458,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 445,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 445,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 424,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 424,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 407,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 407,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 391,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 391,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 379,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 379,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 376,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 361,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 349,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 327,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 327,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 306,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 306,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 306,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 289,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 289,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 274,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 257,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 257,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 240,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 240,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 240,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 232,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 232,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 226,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 226,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 226,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 226,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 226,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 204,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 183,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 183,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 169,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 169,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 163,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 163,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 163,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 163,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 153,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 153,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 132,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 132,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 132,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 106,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 106,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 87,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 87,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 67,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 67,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 61,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 61,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 55,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 55,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 55,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 55,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 55,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 40,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 40,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 32,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 32,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 9,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 9,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 7,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 7,
+        "side": "home",
+        "pid": "64",
+        "name": "林正",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 7,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 7,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 1,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 1,
+        "side": "home",
+        "pid": "64",
+        "name": "林正",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 720,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 720,
+        "side": "home",
+        "pid": "64",
+        "name": "林正",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 700,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 683,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 683,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 674,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 674,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 674,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 665,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 665,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 642,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 642,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 628,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 628,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 628,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 621,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 621,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 599,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 599,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 583,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 583,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 568,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 568,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 556,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 556,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 533,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 533,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 530,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 530,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 510,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 496,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 496,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 479,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 479,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 467,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 453,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 453,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 452,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 452,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 440,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 440,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 434,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 434,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 416,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 416,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 404,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 404,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 391,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 367,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 355,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 318,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 318,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 317,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 317,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 317,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 317,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 306,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 306,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 293,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 293,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 293,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 270,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 270,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 266,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 266,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 260,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 238,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 238,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 207,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 184,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 184,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 178,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 178,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 178,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 178,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 178,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 175,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 175,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 162,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 144,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 144,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 139,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 117,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 117,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 100,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 100,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 74,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 54,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 54,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 48,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 48,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 35,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 35,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 33,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 33,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 33,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 33,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 33,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 15,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 15,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 10,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 0,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "away",
+        "pid": "453",
+        "name": "种義仁",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 720,
+        "side": "home",
+        "pid": "294",
+        "name": "林洺威",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 709,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 709,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 706,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 689,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 689,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 689,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 671,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 671,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 650,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 631,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 631,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 617,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 617,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 614,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 614,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 593,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 593,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 583,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 562,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 562,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 559,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 559,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 535,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 535,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 529,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 529,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 503,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 495,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 495,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 490,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 475,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 475,
+        "side": "away",
+        "pid": "270",
+        "name": "陳范柏彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 475,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 475,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 475,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 460,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 460,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 451,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 451,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 449,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 449,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 449,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 426,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 426,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 409,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 409,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 382,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 364,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 364,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 338,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 338,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 338,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 328,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 328,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 317,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 317,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 296,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 296,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 277,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 277,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "away",
+        "pid": "530",
+        "name": "李盛新",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 266,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 248,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 248,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 224,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 224,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 224,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 210,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 210,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 193,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 193,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 190,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 190,
+        "side": "home",
+        "pid": "58",
+        "name": "關達祐",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 181,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 181,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 172,
+        "side": "home",
+        "pid": "376",
+        "name": "劉承彥",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 151,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 151,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 128,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 103,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 103,
+        "side": "away",
+        "pid": "443",
+        "name": "翟蒙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 90,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 78,
+        "side": "away",
+        "pid": "444",
+        "name": "白薩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 78,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 72,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 72,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 70,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 69,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 69,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 69,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "home",
+        "pid": "492",
+        "name": "陳將双",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 38,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 38,
+        "side": "home",
+        "pid": "218",
+        "name": "李家慷",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 38,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 33,
+        "side": "away",
+        "pid": "84",
+        "name": "高國豪",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 33,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 30,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 30,
+        "side": "home",
+        "pid": "438",
+        "name": "威希",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 30,
+        "side": "away",
+        "pid": "529",
+        "name": "霸而穩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 29,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 27,
+        "side": "away",
+        "pid": "442",
+        "name": "谷毛唯嘉",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 27,
+        "side": "home",
+        "pid": "252",
+        "name": "伯朗",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      }
+    ],
+    "report": {
+      "key": [],
+      "keyPlayers": [],
+      "lineups": [],
+      "issues": {
+        "invalid_seconds": 659,
+        "unknown_score": 28,
+        "box_points": 1,
+        "box_fgm": 1,
+        "box_fga": 3,
+        "box_turnovers": 2
+      },
+      "counts": {
+        "home": {
+          "58": {
+            "points": 8,
+            "turnovers": 3,
+            "fgm": 3,
+            "fga": 6,
+            "assists": 4,
+            "steals": 1,
+            "blocks": 0
+          },
+          "252": {
+            "points": 17,
+            "turnovers": 0,
+            "fgm": 5,
+            "fga": 13,
+            "assists": 2,
+            "steals": 1,
+            "blocks": 2
+          },
+          "294": {
+            "points": 2,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 2,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "293": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 1,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "492": {
+            "points": 21,
+            "turnovers": 1,
+            "fgm": 9,
+            "fga": 13,
+            "assists": 7,
+            "steals": 1,
+            "blocks": 1
+          },
+          "218": {
+            "points": 17,
+            "turnovers": 2,
+            "fgm": 5,
+            "fga": 8,
+            "assists": 2,
+            "steals": 2,
+            "blocks": 0
+          },
+          "438": {
+            "points": 8,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 8,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 0
+          },
+          "376": {
+            "points": 3,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 2,
+            "assists": 0,
+            "steals": 1,
+            "blocks": 0
+          },
+          "64": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 0,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "544": {},
+          "92": {},
+          "219": {}
+        },
+        "away": {
+          "442": {
+            "points": 11,
+            "turnovers": 3,
+            "fgm": 4,
+            "fga": 12,
+            "assists": 4,
+            "steals": 2,
+            "blocks": 0
+          },
+          "529": {
+            "points": 21,
+            "turnovers": 3,
+            "fgm": 9,
+            "fga": 14,
+            "assists": 3,
+            "steals": 0,
+            "blocks": 4
+          },
+          "444": {
+            "points": 4,
+            "turnovers": 4,
+            "fgm": 1,
+            "fga": 8,
+            "assists": 7,
+            "steals": 4,
+            "blocks": 0
+          },
+          "443": {
+            "points": 21,
+            "turnovers": 1,
+            "fgm": 8,
+            "fga": 13,
+            "assists": 3,
+            "steals": 2,
+            "blocks": 1
+          },
+          "270": {
+            "points": 8,
+            "turnovers": 1,
+            "fgm": 3,
+            "fga": 8,
+            "assists": 0,
+            "steals": 1,
+            "blocks": 0
+          },
+          "84": {
+            "points": 18,
+            "turnovers": 2,
+            "fgm": 7,
+            "fga": 15,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "378": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 0,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "453": {
+            "points": 2,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 1,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "530": {
+            "points": 2,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 5,
+            "assists": 0,
+            "steals": 1,
+            "blocks": 0
+          },
+          "380": {},
+          "531": {},
+          "499": {},
+          "441": {}
+        }
+      }
+    },
+    "clockCorrections": 0,
+    "identityCorrections": 0,
+    "pbpSource": "https://pleagueofficial.com/api/playbyplay.php?uuid=4818d3ac-bc19-11f1-a9b0-c7b55615e37f",
+    "statsVersion": 2,
+    "advanced": {
+      "players": [
+        {
+          "id": "84",
+          "side": "away",
+          "name": "高國豪",
+          "seconds": 1959,
+          "points": 18,
+          "usg": 27.798750513500515,
+          "eff": 9,
+          "assists": 0,
+          "turnovers": 2,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "442",
+          "side": "away",
+          "name": "谷毛唯嘉",
+          "seconds": 2101,
+          "points": 11,
+          "usg": 22.49016933613784,
+          "eff": 7,
+          "assists": 4,
+          "turnovers": 4,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "529",
+          "side": "away",
+          "name": "霸而穩",
+          "seconds": 2727,
+          "points": 21,
+          "usg": 19.83988390635618,
+          "eff": 35,
+          "assists": 3,
+          "turnovers": 3,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "444",
+          "side": "away",
+          "name": "白薩",
+          "seconds": 1966,
+          "points": 4,
+          "usg": 19.347780187719536,
+          "eff": 8,
+          "assists": 7,
+          "turnovers": 4,
+          "ast_to": 1.75,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "270",
+          "side": "away",
+          "name": "陳范柏彥",
+          "seconds": 1413,
+          "points": 8,
+          "usg": 18.81044815892739,
+          "eff": 4,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "530",
+          "side": "away",
+          "name": "李盛新",
+          "seconds": 948,
+          "points": 2,
+          "usg": 18.691394689567087,
+          "eff": -2,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "443",
+          "side": "away",
+          "name": "翟蒙",
+          "seconds": 2590,
+          "points": 21,
+          "usg": 16.966878984926566,
+          "eff": 27,
+          "assists": 3,
+          "turnovers": 1,
+          "ast_to": 3.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "453",
+          "side": "away",
+          "name": "种義仁",
+          "seconds": 543,
+          "points": 2,
+          "usg": 10.877496725420256,
+          "eff": 3,
+          "assists": 2,
+          "turnovers": 1,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "378",
+          "side": "away",
+          "name": "丹尼爾",
+          "seconds": 153,
+          "points": 0,
+          "usg": 0.0,
+          "eff": 1,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "294",
+          "side": "home",
+          "name": "林洺威",
+          "seconds": 259,
+          "points": 2,
+          "usg": 33.81901192120171,
+          "eff": 0,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "544",
+          "side": "home",
+          "name": "史密斯",
+          "seconds": 2223,
+          "points": 22,
+          "usg": 32.204786718809004,
+          "eff": 27,
+          "assists": 4,
+          "turnovers": 3,
+          "ast_to": 1.3333333333333333,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "438",
+          "side": "home",
+          "name": "威希",
+          "seconds": 1369,
+          "points": 8,
+          "usg": 26.70178562859565,
+          "eff": 5,
+          "assists": 1,
+          "turnovers": 1,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "492",
+          "side": "home",
+          "name": "陳將双",
+          "seconds": 2302,
+          "points": 21,
+          "usg": 21.257300855492204,
+          "eff": 30,
+          "assists": 7,
+          "turnovers": 1,
+          "ast_to": 7.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "252",
+          "side": "home",
+          "name": "伯朗",
+          "seconds": 2168,
+          "points": 17,
+          "usg": 21.062838365609934,
+          "eff": 18,
+          "assists": 2,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "218",
+          "side": "home",
+          "name": "李家慷",
+          "seconds": 2310,
+          "points": 17,
+          "usg": 15.420103011343887,
+          "eff": 18,
+          "assists": 2,
+          "turnovers": 2,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "58",
+          "side": "home",
+          "name": "關達祐",
+          "seconds": 2115,
+          "points": 8,
+          "usg": 12.424289485945023,
+          "eff": 12,
+          "assists": 4,
+          "turnovers": 3,
+          "ast_to": 1.3333333333333333,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "293",
+          "side": "home",
+          "name": "丁恩迪",
+          "seconds": 294,
+          "points": 0,
+          "usg": 9.930979691146531,
+          "eff": 1,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "376",
+          "side": "home",
+          "name": "劉承彥",
+          "seconds": 1307,
+          "points": 3,
+          "usg": 6.7017016737499935,
+          "eff": 3,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "64",
+          "side": "home",
+          "name": "林正",
+          "seconds": 7,
+          "points": 0,
+          "usg": 0.0,
+          "eff": 1,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "92",
+          "side": "home",
+          "name": "譚傑龍",
+          "seconds": 46,
+          "points": 0,
+          "usg": 0.0,
+          "eff": 0,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        }
+      ],
+      "benchmark": {
+        "id": "529",
+        "side": "away",
+        "name": "霸而穩",
+        "seconds": 2727,
+        "points": 21,
+        "usg": 19.83988390635618,
+        "eff": 35,
+        "assists": 3,
+        "turnovers": 3,
+        "ast_to": 1.0,
+        "potential_assists": null,
+        "passes_made": null,
+        "passes_received": null,
+        "secondary_assists": null,
+        "vorp": null
+      },
+      "observation": {
+        "teams": {
+          "home": {
+            "ts": 57.21625408687529,
+            "fta_rate": 43.05555555555556,
+            "assisted_fg_pct": 62.5,
+            "ft_points_pct": 25.510204081632654,
+            "efg": 50.69444444444444,
+            "three_attempt_pct": 36.111111111111114,
+            "three_points_pct": 27.551020408163264,
+            "oreb_pct": 36.36363636363637,
+            "dreb_pct": 72.72727272727273,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": 116.55566127497622,
+            "tov_pct_est": 15.461465271170315,
+            "source_counts": {
+              "points": 98,
+              "fgm": 32,
+              "fga": 72,
+              "three_made": 9,
+              "three_attempted": 26,
+              "ftm": 25,
+              "fta": 31,
+              "assists": 20,
+              "turnovers": 13,
+              "offensive_rebounds": 16,
+              "defensive_rebounds": 32
+            }
+          },
+          "away": {
+            "ts": 54.02384500745157,
+            "fta_rate": 10.38961038961039,
+            "assisted_fg_pct": 55.88235294117647,
+            "ft_points_pct": 8.045977011494253,
+            "efg": 51.94805194805195,
+            "three_attempt_pct": 42.857142857142854,
+            "three_points_pct": 41.37931034482759,
+            "oreb_pct": 27.272727272727273,
+            "dreb_pct": 63.63636363636363,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": 103.47288296860134,
+            "tov_pct_est": 20.21883920076118,
+            "source_counts": {
+              "points": 87,
+              "fgm": 34,
+              "fga": 77,
+              "three_made": 12,
+              "three_attempted": 33,
+              "ftm": 7,
+              "fta": 8,
+              "assists": 19,
+              "turnovers": 17,
+              "offensive_rebounds": 12,
+              "defensive_rebounds": 28
+            }
+          }
+        },
+        "possessions_est": 84.08,
+        "regulation_minutes": 48,
+        "warnings": [],
+        "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+      },
+      "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+      "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+      "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+      "ato": {
+        "records": [
+          {
+            "period": 2,
+            "timeout_sec": 483,
+            "timeout_side": "home",
+            "offense": "home",
+            "defense": "away",
+            "points": 0,
+            "turnovers": 1,
+            "finisher": "376",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 376,
+            "timeout_side": "away",
+            "offense": "home",
+            "defense": "away",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": null,
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 120,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "270",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 40,
+            "timeout_side": "home",
+            "offense": "home",
+            "defense": "away",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "252",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 529,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "530",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 266,
+            "timeout_side": "away",
+            "offense": null,
+            "defense": null,
+            "points": 0,
+            "turnovers": 0,
+            "finisher": null,
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 172,
+            "timeout_side": "home",
+            "offense": "home",
+            "defense": "away",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "252",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 70,
+            "timeout_side": "home",
+            "offense": null,
+            "defense": null,
+            "points": 0,
+            "turnovers": 0,
+            "finisher": null,
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 38,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "84",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 29,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "442",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          }
+        ],
+        "summary": [
+          {
+            "side": "home",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          },
+          {
+            "side": "away",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          }
+        ],
+        "excluded": 10,
+        "total": 10
+      }
+    }
+  },
   "plg:697": {
     "league": "plg",
     "id": "697",
