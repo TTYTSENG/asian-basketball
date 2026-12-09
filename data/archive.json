@@ -2615187,5 +2615187,4838 @@
         "total": 7
       }
     }
+  },
+  "cba:100110625": {
+    "league": "cba",
+    "id": "100110625",
+    "date": "2026-12-08",
+    "home": "山东高速",
+    "away": "浙江浙商证券",
+    "score": [
+      101,
+      94
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110625&date=2026-12-08&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第11轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "players": {
+      "home": [
+        {
+          "id": "908000",
+          "name": "高诗岩",
+          "points": 22,
+          "fgm": 7,
+          "fga": 9,
+          "turnovers": 2,
+          "seconds": 1960,
+          "ftm": 4,
+          "fta": 4,
+          "assists": 14,
+          "rebounds": 3,
+          "steals": 6,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "100111943",
+          "name": "利文斯顿",
+          "points": 18,
+          "fgm": 6,
+          "fga": 19,
+          "turnovers": 2,
+          "seconds": 1741,
+          "ftm": 6,
+          "fta": 7,
+          "assists": 4,
+          "rebounds": 5,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 2
+        },
+        {
+          "id": "100098030",
+          "name": "法耶",
+          "points": 15,
+          "fgm": 7,
+          "fga": 10,
+          "turnovers": 0,
+          "seconds": 1639,
+          "ftm": 1,
+          "fta": 1,
+          "assists": 2,
+          "rebounds": 9,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "907892",
+          "name": "陶汉林",
+          "points": 10,
+          "fgm": 4,
+          "fga": 6,
+          "turnovers": 0,
+          "seconds": 1594,
+          "ftm": 2,
+          "fta": 4,
+          "assists": 0,
+          "rebounds": 3,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 3
+        },
+        {
+          "id": "907846",
+          "name": "陈林坚",
+          "points": 8,
+          "fgm": 3,
+          "fga": 4,
+          "turnovers": 0,
+          "seconds": 782,
+          "ftm": 1,
+          "fta": 1,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "959483",
+          "name": "郭凯",
+          "points": 0,
+          "fgm": 0,
+          "fga": 3,
+          "turnovers": 0,
+          "seconds": 1204,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 2,
+          "rebounds": 3,
+          "steals": 1,
+          "blocks": 0,
+          "fouls": 3
+        },
+        {
+          "id": "100012403",
+          "name": "祝铭震",
+          "points": 7,
+          "fgm": 3,
+          "fga": 5,
+          "turnovers": 0,
+          "seconds": 1201,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 2,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 4
+        },
+        {
+          "id": "100111138",
+          "name": "普卢默",
+          "points": 11,
+          "fgm": 4,
+          "fga": 8,
+          "turnovers": 2,
+          "seconds": 820,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 1,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 0
+        },
+        {
+          "id": "100012416",
+          "name": "王岚嵚",
+          "points": 6,
+          "fgm": 2,
+          "fga": 4,
+          "turnovers": 2,
+          "seconds": 610,
+          "ftm": 2,
+          "fta": 3,
+          "assists": 1,
+          "rebounds": 1,
+          "steals": 1,
+          "blocks": 0,
+          "fouls": 0
+        },
+        {
+          "id": "100094640",
+          "name": "姚柯宇",
+          "points": 4,
+          "fgm": 1,
+          "fga": 3,
+          "turnovers": 1,
+          "seconds": 449,
+          "ftm": 2,
+          "fta": 2,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 1,
+          "blocks": 0,
+          "fouls": 4
+        }
+      ],
+      "away": [
+        {
+          "id": "100107411",
+          "name": "塔克",
+          "points": 30,
+          "fgm": 9,
+          "fga": 19,
+          "turnovers": 5,
+          "seconds": 2028,
+          "ftm": 10,
+          "fta": 10,
+          "assists": 8,
+          "rebounds": 8,
+          "steals": 2,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "907950",
+          "name": "胡金秋",
+          "points": 23,
+          "fgm": 8,
+          "fga": 10,
+          "turnovers": 0,
+          "seconds": 1964,
+          "ftm": 6,
+          "fta": 6,
+          "assists": 1,
+          "rebounds": 13,
+          "steals": 1,
+          "blocks": 0,
+          "fouls": 2
+        },
+        {
+          "id": "907936",
+          "name": "孙铭徽",
+          "points": 5,
+          "fgm": 2,
+          "fga": 9,
+          "turnovers": 2,
+          "seconds": 1726,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 4,
+          "rebounds": 2,
+          "steals": 2,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "100005271",
+          "name": "朱俊龙",
+          "points": 0,
+          "fgm": 0,
+          "fga": 4,
+          "turnovers": 0,
+          "seconds": 1669,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 1,
+          "rebounds": 5,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 1
+        },
+        {
+          "id": "100000329",
+          "name": "李金效",
+          "points": 3,
+          "fgm": 1,
+          "fga": 1,
+          "turnovers": 1,
+          "seconds": 967,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 1,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 4
+        },
+        {
+          "id": "100035139",
+          "name": "威尔斯",
+          "points": 31,
+          "fgm": 11,
+          "fga": 16,
+          "turnovers": 5,
+          "seconds": 1719,
+          "ftm": 4,
+          "fta": 4,
+          "assists": 0,
+          "rebounds": 2,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 2
+        },
+        {
+          "id": "100005465",
+          "name": "吴骁",
+          "points": 1,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 1,
+          "seconds": 1037,
+          "ftm": 1,
+          "fta": 2,
+          "assists": 2,
+          "rebounds": 4,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 5
+        },
+        {
+          "id": "100084195",
+          "name": "侯孟泽",
+          "points": 0,
+          "fgm": 0,
+          "fga": 1,
+          "turnovers": 1,
+          "seconds": 674,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 2,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 4
+        },
+        {
+          "id": "100054685",
+          "name": "续峻玮",
+          "points": 1,
+          "fgm": 0,
+          "fga": 1,
+          "turnovers": 0,
+          "seconds": 216,
+          "ftm": 1,
+          "fta": 2,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "fouls": 0
+        }
+      ]
+    },
+    "stats": {
+      "home": {
+        "points": 101,
+        "fgm": 37,
+        "fga": 71,
+        "turnovers": 10,
+        "ftm": 18,
+        "fta": 22,
+        "seconds": 12000,
+        "assists": 26,
+        "rebounds": 30,
+        "steals": 9,
+        "blocks": 0,
+        "three_made": null,
+        "three_attempted": null,
+        "offensive_rebounds": null,
+        "defensive_rebounds": null
+      },
+      "away": {
+        "points": 94,
+        "fgm": 31,
+        "fga": 61,
+        "turnovers": 16,
+        "ftm": 22,
+        "fta": 24,
+        "seconds": 12000,
+        "assists": 19,
+        "rebounds": 38,
+        "steals": 5,
+        "blocks": 0,
+        "three_made": null,
+        "three_attempted": null,
+        "offensive_rebounds": null,
+        "defensive_rebounds": null
+      }
+    },
+    "statsSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110625&date=2026-12-08&isToMatch=0",
+    "events": [
+      {
+        "period": 1,
+        "sec": 586,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 586,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 561,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 544,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 531,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 512,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 496,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 496,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 491,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 477,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 477,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 460,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 460,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 440,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 428,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 411,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 411,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 411,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 402,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 402,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 387,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 387,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 374,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 374,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 365,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 342,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 342,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 321,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 321,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 319,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 319,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 312,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 312,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 312,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 312,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 299,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 299,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 282,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 282,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 276,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 276,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 274,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 265,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 265,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 243,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 243,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 238,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 238,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 230,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 230,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 230,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 230,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 226,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 226,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 208,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 208,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 205,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 184,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 184,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 173,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 173,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 156,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 146,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 146,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 146,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 146,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 146,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 130,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 130,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 116,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 116,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 94,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 94,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 83,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 83,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 79,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 69,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 69,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 54,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 54,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 54,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 41,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 41,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 30,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 30,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 2,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 2,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 2,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 585,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 585,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 576,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 576,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 555,
+        "side": "away",
+        "pid": "100054685",
+        "name": "续峻玮",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 555,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "away",
+        "pid": "100054685",
+        "name": "续峻玮",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "away",
+        "pid": "100054685",
+        "name": "续峻玮",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 548,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 531,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 531,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 519,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 519,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 497,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 497,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 493,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 493,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 491,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 469,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 451,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 451,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 430,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 430,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 418,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 408,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 408,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 399,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 399,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 394,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "away",
+        "pid": "100054685",
+        "name": "续峻玮",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 383,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 373,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 373,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 368,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 362,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 362,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 351,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 351,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 340,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 340,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 332,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 332,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 326,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 326,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 311,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 294,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 294,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 282,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 282,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 282,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 263,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 263,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 258,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 258,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 255,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 241,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 241,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 233,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 233,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 228,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 228,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 211,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 211,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 211,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 211,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 211,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 200,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 200,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 188,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 188,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 178,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 178,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 173,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 173,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 172,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 159,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 159,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 140,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 140,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 109,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 88,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 88,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 77,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 77,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 74,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 62,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 44,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 44,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 30,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 30,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 23,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 23,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 13,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 13,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 1,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 1,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 585,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 585,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 577,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 577,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 574,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 555,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 555,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 546,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 546,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 546,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 525,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 525,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 513,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 513,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 494,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 494,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 488,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 470,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 470,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 451,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 451,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "home",
+        "pid": "907846",
+        "name": "陈林坚",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 445,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 425,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 425,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 394,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 391,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 391,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 381,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 358,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 358,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 353,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 353,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 345,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 345,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 339,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 337,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 337,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 313,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 313,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 306,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 306,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 297,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 297,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 288,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 288,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 282,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 282,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 276,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 276,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 248,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 226,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 226,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 226,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 226,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 207,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 186,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 186,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 181,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 168,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 168,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 141,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 141,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 122,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 122,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 106,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 106,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 101,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 97,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 97,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 97,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 97,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 84,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 84,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 84,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 84,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 71,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 55,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 55,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 45,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 26,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 26,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 3,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 581,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 581,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 559,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 559,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 540,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 540,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 540,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 540,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 528,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 528,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 509,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 509,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 509,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 509,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 509,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 499,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 487,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 465,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 465,
+        "side": "away",
+        "pid": "100005271",
+        "name": "朱俊龙",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "100084195",
+        "name": "侯孟泽",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 432,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 432,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 418,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 399,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 399,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 377,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 377,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 372,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 362,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 362,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 358,
+        "side": "home",
+        "pid": "100111138",
+        "name": "普卢默",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 358,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 358,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 358,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 345,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 345,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 326,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 326,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 326,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 311,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 311,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 311,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 311,
+        "side": "away",
+        "pid": "100035139",
+        "name": "威尔斯",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 311,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 297,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 297,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 297,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 297,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 281,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 281,
+        "side": "home",
+        "pid": "959483",
+        "name": "郭凯",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 267,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 256,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 256,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 237,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 216,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 216,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 200,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 200,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 195,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 177,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 171,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 171,
+        "side": "away",
+        "pid": "100005465",
+        "name": "吴骁",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 171,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 171,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 171,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 154,
+        "side": "away",
+        "pid": "100000329",
+        "name": "李金效",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 154,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 134,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 134,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 124,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 124,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 117,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 117,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 100,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 100,
+        "side": "home",
+        "pid": "908000",
+        "name": "高诗岩",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 83,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 83,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 64,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 58,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 58,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "907892",
+        "name": "陶汉林",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": "home",
+        "pid": "100012403",
+        "name": "祝铭震",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 53,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "away",
+        "pid": "100107411",
+        "name": "塔克",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "home",
+        "pid": "100098030",
+        "name": "法耶",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "home",
+        "pid": "100094640",
+        "name": "姚柯宇",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 50,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 30,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 30,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 28,
+        "side": "home",
+        "pid": "100111943",
+        "name": "利文斯顿",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 28,
+        "side": "away",
+        "pid": "907950",
+        "name": "胡金秋",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 28,
+        "side": "away",
+        "pid": "907936",
+        "name": "孙铭徽",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 28,
+        "side": "home",
+        "pid": "100012416",
+        "name": "王岚嵚",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      }
+    ],
+    "report": {
+      "key": [],
+      "keyPlayers": [],
+      "lineups": [],
+      "issues": {
+        "absent_player": 3,
+        "unknown_score": 46,
+        "invalid_seconds": 799,
+        "box_turnovers": 2,
+        "unparsed_events": 1,
+        "missing_clock": 1
+      },
+      "counts": {
+        "home": {
+          "100098030": {
+            "points": 15,
+            "turnovers": 0,
+            "fgm": 7,
+            "fga": 10,
+            "assists": 1,
+            "steals": 0,
+            "blocks": 0
+          },
+          "908000": {
+            "points": 22,
+            "turnovers": 2,
+            "fgm": 7,
+            "fga": 9,
+            "assists": 10,
+            "steals": 6,
+            "blocks": 0
+          },
+          "100111943": {
+            "points": 18,
+            "turnovers": 2,
+            "fgm": 6,
+            "fga": 19,
+            "assists": 3,
+            "steals": 0,
+            "blocks": 0
+          },
+          "907892": {
+            "points": 10,
+            "turnovers": 0,
+            "fgm": 4,
+            "fga": 6,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "907846": {
+            "points": 8,
+            "turnovers": 0,
+            "fgm": 3,
+            "fga": 4,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "959483": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 3,
+            "assists": 2,
+            "steals": 1,
+            "blocks": 0
+          },
+          "100012416": {
+            "points": 6,
+            "turnovers": 2,
+            "fgm": 2,
+            "fga": 4,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 0
+          },
+          "100012403": {
+            "points": 7,
+            "turnovers": 0,
+            "fgm": 3,
+            "fga": 5,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "100111138": {
+            "points": 11,
+            "turnovers": 2,
+            "fgm": 4,
+            "fga": 8,
+            "assists": 1,
+            "steals": 0,
+            "blocks": 0
+          },
+          "100094640": {
+            "points": 4,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 3,
+            "assists": 0,
+            "steals": 1,
+            "blocks": 0
+          }
+        },
+        "away": {
+          "100005271": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 4,
+            "assists": 1,
+            "steals": 0,
+            "blocks": 0
+          },
+          "907936": {
+            "points": 5,
+            "turnovers": 2,
+            "fgm": 2,
+            "fga": 9,
+            "assists": 3,
+            "steals": 2,
+            "blocks": 0
+          },
+          "100107411": {
+            "points": 30,
+            "turnovers": 4,
+            "fgm": 9,
+            "fga": 19,
+            "assists": 8,
+            "steals": 2,
+            "blocks": 0
+          },
+          "100000329": {
+            "points": 3,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 1,
+            "assists": 1,
+            "steals": 0,
+            "blocks": 0
+          },
+          "907950": {
+            "points": 23,
+            "turnovers": 0,
+            "fgm": 8,
+            "fga": 10,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 0
+          },
+          "100005465": {
+            "points": 1,
+            "turnovers": 1,
+            "fgm": 0,
+            "fga": 0,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "100035139": {
+            "points": 31,
+            "turnovers": 4,
+            "fgm": 11,
+            "fga": 16,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "100084195": {
+            "points": 0,
+            "turnovers": 1,
+            "fgm": 0,
+            "fga": 1,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "100054685": {
+            "points": 1,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 1,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          }
+        }
+      }
+    },
+    "pbpSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110625&date=2026-12-08&isToMatch=0",
+    "periodSeconds": 600,
+    "statsVersion": 2,
+    "advanced": {
+      "players": [
+        {
+          "id": "100107411",
+          "side": "away",
+          "name": "塔克",
+          "seconds": 2028,
+          "points": 30,
+          "usg": 38.38449914986444,
+          "eff": 33,
+          "assists": 8,
+          "turnovers": 5,
+          "ast_to": 1.6,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100035139",
+          "side": "away",
+          "name": "威尔斯",
+          "seconds": 1719,
+          "points": 31,
+          "usg": 36.291245215447375,
+          "eff": 23,
+          "assists": 0,
+          "turnovers": 5,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100054685",
+          "side": "away",
+          "name": "续峻玮",
+          "seconds": 216,
+          "points": 1,
+          "usg": 23.856657022486168,
+          "eff": -1,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "907950",
+          "side": "away",
+          "name": "胡金秋",
+          "seconds": 1964,
+          "points": 23,
+          "usg": 17.640507667014948,
+          "eff": 36,
+          "assists": 1,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "907936",
+          "side": "away",
+          "name": "孙铭徽",
+          "seconds": 1726,
+          "points": 5,
+          "usg": 17.46857112911021,
+          "eff": 4,
+          "assists": 4,
+          "turnovers": 2,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100084195",
+          "side": "away",
+          "name": "侯孟泽",
+          "seconds": 674,
+          "points": 0,
+          "usg": 8.133464733974701,
+          "eff": 1,
+          "assists": 2,
+          "turnovers": 1,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100005271",
+          "side": "away",
+          "name": "朱俊龙",
+          "seconds": 1669,
+          "points": 0,
+          "usg": 6.569149467584121,
+          "eff": 2,
+          "assists": 1,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100000329",
+          "side": "away",
+          "name": "李金效",
+          "seconds": 967,
+          "points": 3,
+          "usg": 5.6690333306090475,
+          "eff": 3,
+          "assists": 1,
+          "turnovers": 1,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100005465",
+          "side": "away",
+          "name": "吴骁",
+          "seconds": 1037,
+          "points": 1,
+          "usg": 4.9691783190520855,
+          "eff": 5,
+          "assists": 2,
+          "turnovers": 1,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100111943",
+          "side": "home",
+          "name": "利文斯顿",
+          "seconds": 1741,
+          "points": 18,
+          "usg": 36.60643546608217,
+          "eff": 11,
+          "assists": 4,
+          "turnovers": 2,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100111138",
+          "side": "home",
+          "name": "普卢默",
+          "seconds": 820,
+          "points": 11,
+          "usg": 32.276458626959446,
+          "eff": 6,
+          "assists": 1,
+          "turnovers": 2,
+          "ast_to": 0.5,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100012416",
+          "side": "home",
+          "name": "王岚嵚",
+          "seconds": 610,
+          "points": 6,
+          "usg": 31.760035288928098,
+          "eff": 4,
+          "assists": 1,
+          "turnovers": 2,
+          "ast_to": 0.5,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100094640",
+          "side": "home",
+          "name": "姚柯宇",
+          "seconds": 449,
+          "points": 4,
+          "usg": 28.765585042681725,
+          "eff": 2,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "908000",
+          "side": "home",
+          "name": "高诗岩",
+          "seconds": 1960,
+          "points": 22,
+          "usg": 17.230359280898064,
+          "eff": 41,
+          "assists": 14,
+          "turnovers": 2,
+          "ast_to": 7.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100098030",
+          "side": "home",
+          "name": "法耶",
+          "seconds": 1639,
+          "points": 15,
+          "usg": 16.858591031950848,
+          "eff": 23,
+          "assists": 2,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "907846",
+          "side": "home",
+          "name": "陈林坚",
+          "seconds": 782,
+          "points": 8,
+          "usg": 15.027126671231967,
+          "eff": 8,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "907892",
+          "side": "home",
+          "name": "陶汉林",
+          "seconds": 1594,
+          "points": 10,
+          "usg": 12.884665090029383,
+          "eff": 9,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "100012403",
+          "side": "home",
+          "name": "祝铭震",
+          "seconds": 1201,
+          "points": 7,
+          "usg": 11.018607857663092,
+          "eff": 8,
+          "assists": 2,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "959483",
+          "side": "home",
+          "name": "郭凯",
+          "seconds": 1204,
+          "points": 0,
+          "usg": 6.594691712817296,
+          "eff": 3,
+          "assists": 2,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        }
+      ],
+      "benchmark": {
+        "id": "908000",
+        "side": "home",
+        "name": "高诗岩",
+        "seconds": 1960,
+        "points": 22,
+        "usg": 17.230359280898064,
+        "eff": 41,
+        "assists": 14,
+        "turnovers": 2,
+        "ast_to": 7.0,
+        "potential_assists": null,
+        "passes_made": null,
+        "passes_received": null,
+        "secondary_assists": null,
+        "vorp": null
+      },
+      "observation": {
+        "teams": {
+          "home": {
+            "ts": 62.59295984134853,
+            "fta_rate": 30.985915492957748,
+            "assisted_fg_pct": 70.27027027027027,
+            "ft_points_pct": 17.821782178217823,
+            "efg": null,
+            "three_attempt_pct": null,
+            "three_points_pct": null,
+            "oreb_pct": null,
+            "dreb_pct": null,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": null,
+            "tov_pct_est": null,
+            "source_counts": {
+              "points": 101,
+              "fgm": 37,
+              "fga": 71,
+              "three_made": null,
+              "three_attempted": null,
+              "ftm": 18,
+              "fta": 22,
+              "assists": 26,
+              "turnovers": 10,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            }
+          },
+          "away": {
+            "ts": 65.67915036333147,
+            "fta_rate": 39.34426229508197,
+            "assisted_fg_pct": 61.29032258064516,
+            "ft_points_pct": 23.404255319148938,
+            "efg": null,
+            "three_attempt_pct": null,
+            "three_points_pct": null,
+            "oreb_pct": null,
+            "dreb_pct": null,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": null,
+            "tov_pct_est": null,
+            "source_counts": {
+              "points": 94,
+              "fgm": 31,
+              "fga": 61,
+              "three_made": null,
+              "three_attempted": null,
+              "ftm": 22,
+              "fta": 24,
+              "assists": 19,
+              "turnovers": 16,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            }
+          }
+        },
+        "possessions_est": null,
+        "regulation_minutes": 40.0,
+        "warnings": [],
+        "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+      },
+      "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+      "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+      "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+      "ato": {
+        "records": [
+          {
+            "period": 1,
+            "timeout_sec": 274,
+            "timeout_side": null,
+            "offense": "home",
+            "defense": "away",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "907846",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 491,
+            "timeout_side": null,
+            "offense": "home",
+            "defense": "away",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "908000",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 172,
+            "timeout_side": null,
+            "offense": "away",
+            "defense": "home",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "100035139",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 74,
+            "timeout_side": null,
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "100035139",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 3,
+            "timeout_sec": 337,
+            "timeout_side": null,
+            "offense": "home",
+            "defense": "away",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "100111138",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 267,
+            "timeout_side": null,
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "907950",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 83,
+            "timeout_side": null,
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "100107411",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 53,
+            "timeout_side": null,
+            "offense": "away",
+            "defense": "home",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "100107411",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          }
+        ],
+        "summary": [
+          {
+            "side": "home",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          },
+          {
+            "side": "away",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          }
+        ],
+        "excluded": 8,
+        "total": 8
+      }
+    }
   }
 }
