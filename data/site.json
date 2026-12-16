@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T19:47:12+08:00",
-  "asOf": "2026-12-15",
+  "generatedAt": "2026-12-16T15:15:21+08:00",
+  "asOf": "2026-12-16",
   "leagues": [
     {
       "id": "tpbl",
@@ -6752,7 +6752,7 @@
           "quality": "資料驗證限制：出手球員不在重建陣容 1；受影響指標停止判定。 官方事件時間不一致，按事件順序校正 41 筆；共同上場時間為重建值。"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "id": "plg",
@@ -10231,7 +10231,7 @@
           "quality": "資料驗證限制：陣容人數不足的秒數 659、陣容不明的得分事件 28、球員得分不符 1、球員命中數不符 1、球員出手數不符 3、球員失誤紀錄不符 2；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "id": "b",
@@ -32435,49 +32435,13 @@
           "quality": "逐球與官方比分／個人主要數據已對帳。"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "id": "cba",
       "name": "CBA",
       "source": "https://www.cbaleague.com/data/",
       "upcoming": [
-        {
-          "league": "cba",
-          "id": "100110725",
-          "date": "2026-12-15",
-          "home": "青岛崂山啤酒",
-          "away": "新疆广汇能源",
-          "score": [
-            14,
-            8
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110725&date=2026-12-15&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第14轮",
-          "season": 2026,
-          "quarter": 1,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110728",
-          "date": "2026-12-15",
-          "home": "深圳马可波罗",
-          "away": "山东高速",
-          "score": [
-            10,
-            17
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110728&date=2026-12-15&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第14轮",
-          "season": 2026,
-          "quarter": 1,
-          "analysisOnly": true
-        },
         {
           "league": "cba",
           "id": "100110732",
@@ -32981,9 +32945,1355 @@
           "season": 2026,
           "quarter": null,
           "analysisOnly": true
+        },
+        {
+          "league": "cba",
+          "id": "100110834",
+          "date": "2026-12-22",
+          "home": "长白山恩都里",
+          "away": "山东高速",
+          "score": [
+            null,
+            null
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110834&date=2026-12-22&isToMatch=0",
+          "time": "19:35",
+          "complete": false,
+          "competition": "常规赛第17轮",
+          "season": 2026,
+          "quarter": null,
+          "analysisOnly": true
+        },
+        {
+          "league": "cba",
+          "id": "100110837",
+          "date": "2026-12-22",
+          "home": "北京首钢",
+          "away": "江苏肯帝亚",
+          "score": [
+            null,
+            null
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110837&date=2026-12-22&isToMatch=0",
+          "time": "19:35",
+          "complete": false,
+          "competition": "常规赛第17轮",
+          "season": 2026,
+          "quarter": null,
+          "analysisOnly": true
         }
       ],
       "recent": [
+        {
+          "league": "cba",
+          "id": "100110728",
+          "date": "2026-12-15",
+          "home": "深圳马可波罗",
+          "away": "山东高速",
+          "score": [
+            81,
+            84
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110728&date=2026-12-15&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第14轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "stats": {
+            "home": {
+              "points": 81,
+              "fgm": 29,
+              "fga": 59,
+              "turnovers": 12,
+              "ftm": 16,
+              "fta": 21,
+              "seconds": 12000,
+              "assists": 17,
+              "rebounds": 34,
+              "steals": 7,
+              "blocks": 8,
+              "three_made": null,
+              "three_attempted": null,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            },
+            "away": {
+              "points": 84,
+              "fgm": 28,
+              "fga": 73,
+              "turnovers": 14,
+              "ftm": 11,
+              "fta": 14,
+              "seconds": 11996,
+              "assists": 19,
+              "rebounds": 44,
+              "steals": 5,
+              "blocks": 1,
+              "three_made": null,
+              "three_attempted": null,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            }
+          },
+          "statsSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110728&date=2026-12-15&isToMatch=0",
+          "pbpSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110728&date=2026-12-15&isToMatch=0",
+          "periodSeconds": 600,
+          "statsVersion": 2,
+          "advanced": {
+            "players": [
+              {
+                "id": "907892",
+                "side": "away",
+                "name": "陶汉林",
+                "seconds": 367,
+                "points": 0,
+                "usg": 35.08656988123916,
+                "eff": -2,
+                "assists": 0,
+                "turnovers": 2,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100111943",
+                "side": "away",
+                "name": "利文斯顿",
+                "seconds": 1979,
+                "points": 22,
+                "usg": 30.607544958431067,
+                "eff": 20,
+                "assists": 4,
+                "turnovers": 2,
+                "ast_to": 2.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100111138",
+                "side": "away",
+                "name": "普卢默",
+                "seconds": 457,
+                "points": 3,
+                "usg": 28.176742114693155,
+                "eff": -1,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100098030",
+                "side": "away",
+                "name": "法耶",
+                "seconds": 1663,
+                "points": 8,
+                "usg": 19.946219166064008,
+                "eff": 5,
+                "assists": 1,
+                "turnovers": 5,
+                "ast_to": 0.2,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "908000",
+                "side": "away",
+                "name": "高诗岩",
+                "seconds": 1988,
+                "points": 17,
+                "usg": 19.120839247593764,
+                "eff": 18,
+                "assists": 9,
+                "turnovers": 1,
+                "ast_to": 9.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100094640",
+                "side": "away",
+                "name": "姚柯宇",
+                "seconds": 1104,
+                "points": 7,
+                "usg": 18.661987168717058,
+                "eff": 8,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100012416",
+                "side": "away",
+                "name": "王岚嵚",
+                "seconds": 708,
+                "points": 9,
+                "usg": 18.18752986781747,
+                "eff": 11,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "907846",
+                "side": "away",
+                "name": "陈林坚",
+                "seconds": 722,
+                "points": 3,
+                "usg": 17.834863083676964,
+                "eff": 3,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100012403",
+                "side": "away",
+                "name": "祝铭震",
+                "seconds": 1274,
+                "points": 9,
+                "usg": 12.128826825508419,
+                "eff": 9,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "959483",
+                "side": "away",
+                "name": "郭凯",
+                "seconds": 1734,
+                "points": 6,
+                "usg": 10.396470360427148,
+                "eff": 15,
+                "assists": 2,
+                "turnovers": 1,
+                "ast_to": 2.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100111935",
+                "side": "home",
+                "name": "帕克",
+                "seconds": 1322,
+                "points": 17,
+                "usg": 33.39452142815125,
+                "eff": 20,
+                "assists": 2,
+                "turnovers": 2,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100079510",
+                "side": "home",
+                "name": "王浩然",
+                "seconds": 1471,
+                "points": 16,
+                "usg": 25.945277695126723,
+                "eff": 14,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100110457",
+                "side": "home",
+                "name": "蓝逸朗",
+                "seconds": 1325,
+                "points": 3,
+                "usg": 24.56028141989127,
+                "eff": 1,
+                "assists": 0,
+                "turnovers": 2,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100012163",
+                "side": "home",
+                "name": "孙浩钦",
+                "seconds": 1625,
+                "points": 13,
+                "usg": 22.45570979369584,
+                "eff": 14,
+                "assists": 6,
+                "turnovers": 1,
+                "ast_to": 6.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "907858",
+                "side": "home",
+                "name": "李慕豪",
+                "seconds": 541,
+                "points": 5,
+                "usg": 21.451357572384513,
+                "eff": 6,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100097790",
+                "side": "home",
+                "name": "陈潇毅",
+                "seconds": 1425,
+                "points": 7,
+                "usg": 14.692763813821694,
+                "eff": 5,
+                "assists": 2,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100099196",
+                "side": "home",
+                "name": "约翰逊",
+                "seconds": 685,
+                "points": 4,
+                "usg": 13.09938796748441,
+                "eff": 10,
+                "assists": 5,
+                "turnovers": 1,
+                "ast_to": 5.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100109576",
+                "side": "home",
+                "name": "巴吉",
+                "seconds": 1857,
+                "points": 12,
+                "usg": 12.498852392741002,
+                "eff": 25,
+                "assists": 1,
+                "turnovers": 2,
+                "ast_to": 0.5,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100016567",
+                "side": "home",
+                "name": "卢鹏羽",
+                "seconds": 1446,
+                "points": 4,
+                "usg": 12.410900079843458,
+                "eff": 4,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100093307",
+                "side": "home",
+                "name": "耿鹏酌",
+                "seconds": 265,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 0,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100108113",
+                "side": "home",
+                "name": "吴铠博",
+                "seconds": 38,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 0,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              }
+            ],
+            "benchmark": {
+              "id": "100109576",
+              "side": "home",
+              "name": "巴吉",
+              "seconds": 1857,
+              "points": 12,
+              "usg": 12.498852392741002,
+              "eff": 25,
+              "assists": 1,
+              "turnovers": 2,
+              "ast_to": 0.5,
+              "potential_assists": null,
+              "passes_made": null,
+              "passes_received": null,
+              "secondary_assists": null,
+              "vorp": null
+            },
+            "observation": {
+              "teams": {
+                "home": {
+                  "ts": 59.3493552168816,
+                  "fta_rate": 35.59322033898305,
+                  "assisted_fg_pct": 58.62068965517241,
+                  "ft_points_pct": 19.753086419753085,
+                  "efg": null,
+                  "three_attempt_pct": null,
+                  "three_points_pct": null,
+                  "oreb_pct": null,
+                  "dreb_pct": null,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": null,
+                  "tov_pct_est": null,
+                  "source_counts": {
+                    "points": 81,
+                    "fgm": 29,
+                    "fga": 59,
+                    "three_made": null,
+                    "three_attempted": null,
+                    "ftm": 16,
+                    "fta": 21,
+                    "assists": 17,
+                    "turnovers": 12,
+                    "offensive_rebounds": null,
+                    "defensive_rebounds": null
+                  }
+                },
+                "away": {
+                  "ts": 53.057099545224865,
+                  "fta_rate": 19.17808219178082,
+                  "assisted_fg_pct": 67.85714285714286,
+                  "ft_points_pct": 13.095238095238095,
+                  "efg": null,
+                  "three_attempt_pct": null,
+                  "three_points_pct": null,
+                  "oreb_pct": null,
+                  "dreb_pct": null,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": null,
+                  "tov_pct_est": null,
+                  "source_counts": {
+                    "points": 84,
+                    "fgm": 28,
+                    "fga": 73,
+                    "three_made": null,
+                    "three_attempted": null,
+                    "ftm": 11,
+                    "fta": 14,
+                    "assists": 19,
+                    "turnovers": 14,
+                    "offensive_rebounds": null,
+                    "defensive_rebounds": null
+                  }
+                }
+              },
+              "possessions_est": null,
+              "regulation_minutes": 40.0,
+              "warnings": [],
+              "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+            },
+            "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+            "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+            "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+            "ato": {
+              "records": [
+                {
+                  "period": 1,
+                  "timeout_sec": 191,
+                  "timeout_side": null,
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 2,
+                  "turnovers": 0,
+                  "finisher": "100110457",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 2,
+                  "timeout_sec": 311,
+                  "timeout_side": null,
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "100110457",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 3,
+                  "timeout_sec": 194,
+                  "timeout_side": null,
+                  "offense": null,
+                  "defense": null,
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": null,
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 111,
+                  "timeout_side": null,
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "100110457",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 60,
+                  "timeout_side": null,
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 3,
+                  "turnovers": 0,
+                  "finisher": "100012416",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 31,
+                  "timeout_side": null,
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "100079510",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                }
+              ],
+              "summary": [
+                {
+                  "side": "home",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                },
+                {
+                  "side": "away",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                }
+              ],
+              "excluded": 6,
+              "total": 6
+            }
+          },
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "约翰逊 本場 4 分，較之前三場平均 16.3 分減少 12.3 分；上場 11.4 分鐘（之前平均 27.3 分鐘），投籃 2/2。此提示也可能受上場時間或對手影響。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [
+            {
+              "name": "约翰逊",
+              "team": "深圳马可波罗",
+              "points": 4,
+              "average": 16.333333333333332,
+              "delta": -12.333333333333332,
+              "minutes": 11.416666666666666,
+              "previousMinutes": 27.3,
+              "fgm": 2,
+              "fga": 2
+            }
+          ],
+          "quality": "資料驗證限制：出手球員不在重建陣容 37、陣容人數不足的秒數 1038、陣容不明的得分事件 43、逐球得分與正式比分不符 1、球員出手數不符 8、球員失誤紀錄不符 2、球員得分不符 1、球員命中數不符 1、缺少事件時間 1；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110725",
+          "date": "2026-12-15",
+          "home": "青岛崂山啤酒",
+          "away": "新疆广汇能源",
+          "score": [
+            90,
+            75
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110725&date=2026-12-15&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第14轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "stats": {
+            "home": {
+              "points": 90,
+              "fgm": 29,
+              "fga": 63,
+              "turnovers": 11,
+              "ftm": 19,
+              "fta": 26,
+              "seconds": 12000,
+              "assists": 16,
+              "rebounds": 39,
+              "steals": 9,
+              "blocks": 5,
+              "three_made": null,
+              "three_attempted": null,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            },
+            "away": {
+              "points": 75,
+              "fgm": 25,
+              "fga": 64,
+              "turnovers": 11,
+              "ftm": 18,
+              "fta": 27,
+              "seconds": 12000,
+              "assists": 16,
+              "rebounds": 39,
+              "steals": 2,
+              "blocks": 4,
+              "three_made": null,
+              "three_attempted": null,
+              "offensive_rebounds": null,
+              "defensive_rebounds": null
+            }
+          },
+          "statsSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110725&date=2026-12-15&isToMatch=0",
+          "pbpSource": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110725&date=2026-12-15&isToMatch=0",
+          "periodSeconds": 600,
+          "statsVersion": 2,
+          "advanced": {
+            "players": [
+              {
+                "id": "907927",
+                "side": "away",
+                "name": "阿不都沙拉木",
+                "seconds": 1929,
+                "points": 25,
+                "usg": 31.447891874242803,
+                "eff": 26,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100096827",
+                "side": "away",
+                "name": "辛普森",
+                "seconds": 1210,
+                "points": 11,
+                "usg": 30.866170494497972,
+                "eff": 7,
+                "assists": 6,
+                "turnovers": 4,
+                "ast_to": 1.5,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100111144",
+                "side": "away",
+                "name": "杨",
+                "seconds": 1472,
+                "points": 16,
+                "usg": 25.822723997117468,
+                "eff": 12,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100070331",
+                "side": "away",
+                "name": "杨芮",
+                "seconds": 521,
+                "points": 0,
+                "usg": 21.20868283475255,
+                "eff": -2,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100098112",
+                "side": "away",
+                "name": "劳森",
+                "seconds": 1518,
+                "points": 7,
+                "usg": 20.017615501641444,
+                "eff": 12,
+                "assists": 2,
+                "turnovers": 2,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100072221",
+                "side": "away",
+                "name": "冯傲",
+                "seconds": 896,
+                "points": 4,
+                "usg": 18.128453038674035,
+                "eff": 2,
+                "assists": 2,
+                "turnovers": 2,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100110289",
+                "side": "away",
+                "name": "张俊生",
+                "seconds": 522,
+                "points": 2,
+                "usg": 15.87603988061218,
+                "eff": 1,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100013042",
+                "side": "away",
+                "name": "李炎哲",
+                "seconds": 793,
+                "points": 5,
+                "usg": 13.098033204907583,
+                "eff": 8,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100005280",
+                "side": "away",
+                "name": "齐麟",
+                "seconds": 1702,
+                "points": 5,
+                "usg": 11.36134933876947,
+                "eff": 2,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100057431",
+                "side": "away",
+                "name": "曲笑宇",
+                "seconds": 288,
+                "points": 0,
+                "usg": 9.591774094536525,
+                "eff": 1,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100016514",
+                "side": "away",
+                "name": "西尔扎提",
+                "seconds": 1149,
+                "points": 0,
+                "usg": 4.808408945564002,
+                "eff": 4,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100098036",
+                "side": "home",
+                "name": "约克",
+                "seconds": 1002,
+                "points": 19,
+                "usg": 44.51770616071228,
+                "eff": 15,
+                "assists": 2,
+                "turnovers": 1,
+                "ast_to": 2.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100081774",
+                "side": "home",
+                "name": "韦瑟斯庞",
+                "seconds": 1569,
+                "points": 22,
+                "usg": 43.468608789682115,
+                "eff": 19,
+                "assists": 3,
+                "turnovers": 3,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100099126",
+                "side": "home",
+                "name": "米奇",
+                "seconds": 1536,
+                "points": 11,
+                "usg": 20.701661985018728,
+                "eff": 22,
+                "assists": 5,
+                "turnovers": 3,
+                "ast_to": 1.6666666666666667,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100076216",
+                "side": "home",
+                "name": "段昂君",
+                "seconds": 2121,
+                "points": 16,
+                "usg": 20.1304239573235,
+                "eff": 11,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100104512",
+                "side": "home",
+                "name": "林韦恺",
+                "seconds": 1190,
+                "points": 7,
+                "usg": 11.519214427343972,
+                "eff": 8,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100005403",
+                "side": "home",
+                "name": "吕俊虎",
+                "seconds": 1509,
+                "points": 5,
+                "usg": 11.168941407733376,
+                "eff": 6,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100066587",
+                "side": "home",
+                "name": "张浩博",
+                "seconds": 805,
+                "points": 2,
+                "usg": 10.049549863912347,
+                "eff": 4,
+                "assists": 1,
+                "turnovers": 2,
+                "ast_to": 0.5,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100012244",
+                "side": "home",
+                "name": "纪卓",
+                "seconds": 1305,
+                "points": 6,
+                "usg": 8.60992724611477,
+                "eff": 10,
+                "assists": 2,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100029253",
+                "side": "home",
+                "name": "郭奇芳",
+                "seconds": 431,
+                "points": 2,
+                "usg": 6.517375322610079,
+                "eff": 4,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100000597",
+                "side": "home",
+                "name": "王奕博",
+                "seconds": 82,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 0,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100016483",
+                "side": "home",
+                "name": "张扬",
+                "seconds": 93,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 0,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "100095041",
+                "side": "home",
+                "name": "李俊贤",
+                "seconds": 357,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 1,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              }
+            ],
+            "benchmark": {
+              "id": "907927",
+              "side": "away",
+              "name": "阿不都沙拉木",
+              "seconds": 1929,
+              "points": 25,
+              "usg": 31.447891874242803,
+              "eff": 26,
+              "assists": 1,
+              "turnovers": 0,
+              "ast_to": null,
+              "potential_assists": null,
+              "passes_made": null,
+              "passes_received": null,
+              "secondary_assists": null,
+              "vorp": null
+            },
+            "observation": {
+              "teams": {
+                "home": {
+                  "ts": 60.451370231058576,
+                  "fta_rate": 41.26984126984127,
+                  "assisted_fg_pct": 55.172413793103445,
+                  "ft_points_pct": 21.11111111111111,
+                  "efg": null,
+                  "three_attempt_pct": null,
+                  "three_points_pct": null,
+                  "oreb_pct": null,
+                  "dreb_pct": null,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": null,
+                  "tov_pct_est": null,
+                  "source_counts": {
+                    "points": 90,
+                    "fgm": 29,
+                    "fga": 63,
+                    "three_made": null,
+                    "three_attempted": null,
+                    "ftm": 19,
+                    "fta": 26,
+                    "assists": 16,
+                    "turnovers": 11,
+                    "offensive_rebounds": null,
+                    "defensive_rebounds": null
+                  }
+                },
+                "away": {
+                  "ts": 49.42013705851345,
+                  "fta_rate": 42.1875,
+                  "assisted_fg_pct": 64.0,
+                  "ft_points_pct": 24.0,
+                  "efg": null,
+                  "three_attempt_pct": null,
+                  "three_points_pct": null,
+                  "oreb_pct": null,
+                  "dreb_pct": null,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": null,
+                  "tov_pct_est": null,
+                  "source_counts": {
+                    "points": 75,
+                    "fgm": 25,
+                    "fga": 64,
+                    "three_made": null,
+                    "three_attempted": null,
+                    "ftm": 18,
+                    "fta": 27,
+                    "assists": 16,
+                    "turnovers": 11,
+                    "offensive_rebounds": null,
+                    "defensive_rebounds": null
+                  }
+                }
+              },
+              "possessions_est": null,
+              "regulation_minutes": 40.0,
+              "warnings": [],
+              "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+            },
+            "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+            "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+            "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+            "ato": {
+              "records": [
+                {
+                  "period": 1,
+                  "timeout_sec": 277,
+                  "timeout_side": null,
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 2,
+                  "turnovers": 0,
+                  "finisher": "907927",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 1,
+                  "timeout_sec": 82,
+                  "timeout_side": null,
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "100005403",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 2,
+                  "timeout_sec": 47,
+                  "timeout_side": null,
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "100098112",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 3,
+                  "timeout_sec": 291,
+                  "timeout_side": null,
+                  "offense": null,
+                  "defense": null,
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": null,
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 409,
+                  "timeout_side": null,
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 0,
+                  "turnovers": 1,
+                  "finisher": "100072221",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                }
+              ],
+              "summary": [
+                {
+                  "side": "home",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                },
+                {
+                  "side": "away",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                }
+              ],
+              "excluded": 5,
+              "total": 5
+            }
+          },
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "杨 本場 16 分，較之前三場平均 3.7 分增加 12.3 分；上場 24.5 分鐘（之前平均 8.5 分鐘），投籃 5/12。此提示也可能受上場時間或對手影響。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [
+            {
+              "name": "杨",
+              "team": "新疆广汇能源",
+              "points": 16,
+              "average": 3.6666666666666665,
+              "delta": 12.333333333333334,
+              "minutes": 24.533333333333335,
+              "previousMinutes": 8.494444444444444,
+              "fgm": 5,
+              "fga": 12
+            }
+          ],
+          "quality": "資料驗證限制：出手球員不在重建陣容 35、陣容不明的得分事件 91、陣容人數不足的秒數 2773、逐球得分與正式比分不符 1、球員出手數不符 7、球員失誤紀錄不符 2、球員得分不符 1、球員命中數不符 1、unparsed_events 17、缺少事件時間 17；受影響指標停止判定。"
+        },
         {
           "league": "cba",
           "id": "100110719",
@@ -36958,7 +38268,7 @@
           "quality": "資料驗證限制：出手球員不在重建陣容 32、陣容人數不足的秒數 794、陣容不明的得分事件 38、球員失誤紀錄不符 3、球員出手數不符 5、缺少事件時間 1；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "id": "nbl",
@@ -37116,6 +38426,25 @@
           "periodSeconds": 600,
           "homeId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
           "awayId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6"
+        },
+        {
+          "league": "nbl",
+          "id": "375b49f9-58ad-11f1-94c1-5dfcf5a874c7",
+          "date": "2026-12-22",
+          "home": "NZ Breakers",
+          "away": "Brisbane Bullets",
+          "score": [
+            null,
+            null
+          ],
+          "source": "https://schedule.nbl.com.au/match?league=NBL&match=375b49f9-58ad-11f1-94c1-5dfcf5a874c7&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
+          "time": "14:30",
+          "complete": false,
+          "season": "2026–27",
+          "competition": "澳洲 NBL",
+          "periodSeconds": 600,
+          "homeId": "bbae77db-317d-4c17-aa04-75d53d20ad15",
+          "awayId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30"
         }
       ],
       "recent": [
@@ -40421,7 +41750,7 @@
           "quality": "資料驗證限制：事件時間倒退 34、出手球員不在重建陣容 4、缺少事件時間 3；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     }
   ],
   "news": [
@@ -40430,41 +41759,41 @@
       "source": "https://www.easl.basketball/news",
       "items": [
         {
+          "title": "Game Recap: Goyang Sono Skygunners Advance to EASL Playoffs, Take Down GhostHawks Anew",
+          "url": "https://www.easl.basketball/news/game-recap-goyang-sono-skygunners-advance-to-easl-playoffs-take-down-ghosthawks-anew"
+        },
+        {
           "title": "Game Recap: Macau Hou Chon Fail To Stop Skid, Fall To Taipei Fubon Braves",
           "url": "https://www.easl.basketball/news/game-recap-macau-hou-chon-fail-to-stop-skid-fall-to-taipei-fubon-braves"
         },
         {
           "title": "Game Recap: Ryukyu Golden Kings Shine Bright Against Abra Weavers",
           "url": "https://www.easl.basketball/news/game-recap-ryukyu-golden-kings-shine-bright-against-abra-weavers"
-        },
-        {
-          "title": "Game Recap: Nagasaki Velca Holds On For Road Win Versus Taipei Fubon Braves",
-          "url": "https://www.easl.basketball/news/game-recap-nagasaki-velca-holds-on-for-road-win-versus-taipei-fubon-braves"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "name": "CBA",
       "source": "https://www.cbaleague.com/#/news",
       "items": [
         {
-          "title": "CBA常规赛数据前瞻：青岛崂山啤酒VS新疆广汇能源（12月15日）",
-          "url": "https://www.cbaleague.com/#/news/detail/dcc962d0a7",
-          "date": "2026-12-14"
+          "title": "CBA常规赛数据前瞻：辽宁本钢VS北京首钢（12月16日）",
+          "url": "https://www.cbaleague.com/#/news/detail/f0b6fd3fe7",
+          "date": "2026-12-15"
         },
         {
-          "title": "CBA常规赛数据前瞻：深圳马可波罗VS山东高速（12月15日）",
-          "url": "https://www.cbaleague.com/#/news/detail/a108882db8",
-          "date": "2026-12-14"
+          "title": "CBA常规赛数据前瞻：广州智都集团VS四川锦城（12月16日）",
+          "url": "https://www.cbaleague.com/#/news/detail/b66d005c41",
+          "date": "2026-12-15"
         },
         {
-          "title": "CBA常规赛数据前瞻：江苏肯帝亚VS浙江稠州金租（12月14日）",
-          "url": "https://www.cbaleague.com/#/news/detail/818b7979ad",
-          "date": "2026-12-13"
+          "title": "CBA常规赛数据前瞻：上海久事VS宁波町渥（12月16日）",
+          "url": "https://www.cbaleague.com/#/news/detail/947a2bbcfc",
+          "date": "2026-12-15"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     },
     {
       "name": "FIBA 亞洲賽事",
@@ -40483,7 +41812,7 @@
           "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-asian-qualifiers/news/2027-wcq-asia-november-29-game-center"
         }
       ],
-      "lastSuccess": "2026-12-15T19:47:12+08:00"
+      "lastSuccess": "2026-12-16T15:15:21+08:00"
     }
   ],
   "guides": [
@@ -40662,14 +41991,14 @@
         }
       ],
       "players": [
-        "曹芷豪",
-        "庞峥麟",
-        "沙约克",
-        "蒋浩然",
-        "汤普森",
-        "格雷",
-        "曾繁日",
-        "吴羽佳"
+        "巴吉",
+        "王浩然",
+        "卢鹏羽",
+        "陈潇毅",
+        "约翰逊",
+        "孙浩钦",
+        "蓝逸朗",
+        "帕克"
       ]
     },
     {
