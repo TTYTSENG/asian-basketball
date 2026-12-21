@@ -1860104,6 +1860104,5872 @@
       }
     }
   },
+  "nbl:37596f75-58ad-11f1-af00-fdfc50d4d18e": {
+    "league": "nbl",
+    "id": "37596f75-58ad-11f1-af00-fdfc50d4d18e",
+    "date": "2026-12-21",
+    "home": "Tasmania JackJumpers",
+    "away": "Adelaide 36ers",
+    "score": [
+      83,
+      94
+    ],
+    "source": "https://schedule.nbl.com.au/match?league=NBL&match=37596f75-58ad-11f1-af00-fdfc50d4d18e&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
+    "time": "16:30",
+    "complete": true,
+    "season": "2026–27",
+    "competition": "澳洲 NBL",
+    "periodSeconds": 600,
+    "homeId": "0602b1bc-8dfb-488c-ac11-7895de1a7556",
+    "awayId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
+    "statsSource": "https://schedule.nbl.com.au/api/calendar/match?match=37596f75-58ad-11f1-af00-fdfc50d4d18e&league=NBL",
+    "players": {
+      "home": [
+        {
+          "id": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+          "name": "Dakota Mathias",
+          "points": 17,
+          "fgm": 6,
+          "fga": 16,
+          "turnovers": 0,
+          "seconds": 2158,
+          "ftm": 2,
+          "fta": 3,
+          "assists": 1,
+          "rebounds": 6,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 5,
+          "three_made": 3,
+          "three_attempted": 9
+        },
+        {
+          "id": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+          "name": "Kody Stattmann",
+          "points": 17,
+          "fgm": 5,
+          "fga": 9,
+          "turnovers": 0,
+          "seconds": 1653,
+          "ftm": 3,
+          "fta": 4,
+          "assists": 1,
+          "rebounds": 4,
+          "steals": 1,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 4,
+          "three_made": 4,
+          "three_attempted": 7
+        },
+        {
+          "id": "503613bd-410d-11f0-86d2-9dbbf7342624",
+          "name": "Will Magnay",
+          "points": 11,
+          "fgm": 4,
+          "fga": 12,
+          "turnovers": 1,
+          "seconds": 1847,
+          "ftm": 3,
+          "fta": 6,
+          "assists": 4,
+          "rebounds": 12,
+          "steals": 1,
+          "blocks": 0,
+          "offensive_rebounds": 5,
+          "defensive_rebounds": 7,
+          "three_made": 0,
+          "three_attempted": 1
+        },
+        {
+          "id": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+          "name": "Taran Armstrong",
+          "points": 14,
+          "fgm": 6,
+          "fga": 11,
+          "turnovers": 2,
+          "seconds": 1181,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 5,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 1,
+          "three_made": 2,
+          "three_attempted": 4
+        },
+        {
+          "id": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+          "name": "Josh Bannan",
+          "points": 7,
+          "fgm": 3,
+          "fga": 7,
+          "turnovers": 2,
+          "seconds": 1471,
+          "ftm": 0,
+          "fta": 1,
+          "assists": 6,
+          "rebounds": 4,
+          "steals": 2,
+          "blocks": 0,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 3,
+          "three_made": 1,
+          "three_attempted": 2
+        },
+        {
+          "id": "aff70461-78ad-11f0-a0a5-b53d5691d7c3",
+          "name": "Ryley Haywood",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "8dba126b-7991-11f0-8dc5-3d951dd99a45",
+          "name": "Jed Richardson",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "51027b14-410d-11f0-a609-9dbbf7342624",
+          "name": "Ben Ayre",
+          "points": 5,
+          "fgm": 2,
+          "fga": 9,
+          "turnovers": 0,
+          "seconds": 1046,
+          "ftm": 1,
+          "fta": 1,
+          "assists": 2,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 5
+        },
+        {
+          "id": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+          "name": "Ben Gold",
+          "points": 0,
+          "fgm": 0,
+          "fga": 1,
+          "turnovers": 0,
+          "seconds": 783,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 1,
+          "rebounds": 2,
+          "steals": 1,
+          "blocks": 1,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 2,
+          "three_made": 0,
+          "three_attempted": 1
+        },
+        {
+          "id": "6acd2470-410d-11f0-855a-9dbbf7342624",
+          "name": "Nick Marshall",
+          "points": 10,
+          "fgm": 5,
+          "fga": 8,
+          "turnovers": 1,
+          "seconds": 1489,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 2,
+          "rebounds": 5,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 4,
+          "defensive_rebounds": 1,
+          "three_made": 0,
+          "three_attempted": 1
+        },
+        {
+          "id": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+          "name": "Nicholas Stoddart",
+          "points": 2,
+          "fgm": 1,
+          "fga": 3,
+          "turnovers": 1,
+          "seconds": 372,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 1,
+          "three_made": 0,
+          "three_attempted": 1
+        }
+      ],
+      "away": [
+        {
+          "id": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+          "name": "Nick Rakocevic",
+          "points": 12,
+          "fgm": 4,
+          "fga": 6,
+          "turnovers": 5,
+          "seconds": 1822,
+          "ftm": 4,
+          "fta": 6,
+          "assists": 2,
+          "rebounds": 19,
+          "steals": 1,
+          "blocks": 0,
+          "offensive_rebounds": 5,
+          "defensive_rebounds": 14,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+          "name": "John Jenkins III",
+          "points": 18,
+          "fgm": 6,
+          "fga": 17,
+          "turnovers": 1,
+          "seconds": 2013,
+          "ftm": 4,
+          "fta": 4,
+          "assists": 1,
+          "rebounds": 2,
+          "steals": 1,
+          "blocks": 0,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 1,
+          "three_made": 2,
+          "three_attempted": 8
+        },
+        {
+          "id": "75ac7795-410d-11f0-a812-2902fc2f936f",
+          "name": "Zylan Cheatham",
+          "points": 10,
+          "fgm": 3,
+          "fga": 6,
+          "turnovers": 0,
+          "seconds": 2102,
+          "ftm": 4,
+          "fta": 4,
+          "assists": 7,
+          "rebounds": 9,
+          "steals": 0,
+          "blocks": 1,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 8,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "c658f351-75cc-11f1-9795-d1fdb3712424",
+          "name": "Deonte Williams",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 22,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "759e798b-410d-11f0-9f57-2902fc2f936f",
+          "name": "Harvey White",
+          "points": 0,
+          "fgm": 0,
+          "fga": 1,
+          "turnovers": 0,
+          "seconds": 22,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+          "name": "Mangok Mathiang",
+          "points": 2,
+          "fgm": 1,
+          "fga": 1,
+          "turnovers": 0,
+          "seconds": 414,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 3,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 2,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+          "name": "Isaac White",
+          "points": 7,
+          "fgm": 3,
+          "fga": 7,
+          "turnovers": 0,
+          "seconds": 1609,
+          "ftm": 1,
+          "fta": 2,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 1,
+          "three_made": 0,
+          "three_attempted": 2
+        },
+        {
+          "id": "75fe4664-410d-11f0-a67d-2902fc2f936f",
+          "name": "Ben Griscti",
+          "points": 0,
+          "fgm": 0,
+          "fga": 0,
+          "turnovers": 0,
+          "seconds": 0,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 0,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 0,
+          "three_made": 0,
+          "three_attempted": 0
+        },
+        {
+          "id": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+          "name": "Jacob Rigoni",
+          "points": 3,
+          "fgm": 1,
+          "fga": 2,
+          "turnovers": 0,
+          "seconds": 462,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 1,
+          "three_made": 1,
+          "three_attempted": 2
+        },
+        {
+          "id": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+          "name": "Bul Kuol",
+          "points": 4,
+          "fgm": 2,
+          "fga": 5,
+          "turnovers": 0,
+          "seconds": 1200,
+          "ftm": 0,
+          "fta": 0,
+          "assists": 0,
+          "rebounds": 1,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 0,
+          "defensive_rebounds": 1,
+          "three_made": 0,
+          "three_attempted": 2
+        },
+        {
+          "id": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+          "name": "Bryce Cotton",
+          "points": 38,
+          "fgm": 12,
+          "fga": 24,
+          "turnovers": 1,
+          "seconds": 2334,
+          "ftm": 7,
+          "fta": 8,
+          "assists": 7,
+          "rebounds": 4,
+          "steals": 0,
+          "blocks": 0,
+          "offensive_rebounds": 1,
+          "defensive_rebounds": 3,
+          "three_made": 7,
+          "three_attempted": 14
+        }
+      ]
+    },
+    "stats": {
+      "home": {
+        "points": 83,
+        "fgm": 32,
+        "fga": 76,
+        "turnovers": 7,
+        "ftm": 9,
+        "fta": 15,
+        "seconds": 12000.0,
+        "assists": 22,
+        "rebounds": 40,
+        "steals": 5,
+        "blocks": 1,
+        "three_made": 10,
+        "three_attempted": 31,
+        "offensive_rebounds": 13,
+        "defensive_rebounds": 27
+      },
+      "away": {
+        "points": 94,
+        "fgm": 32,
+        "fga": 69,
+        "turnovers": 8,
+        "ftm": 20,
+        "fta": 24,
+        "seconds": 12000.0,
+        "assists": 17,
+        "rebounds": 44,
+        "steals": 2,
+        "blocks": 1,
+        "three_made": 10,
+        "three_attempted": 28,
+        "offensive_rebounds": 11,
+        "defensive_rebounds": 33
+      }
+    },
+    "events": [
+      {
+        "period": 1,
+        "sec": 587,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 587,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 563,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 563,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 556,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 556,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 547,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 547,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 542,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 542,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 533,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 533,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 522,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 522,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 498,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 481,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 468,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 468,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 503,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 503,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 451,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 444,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 424,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 424,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 400,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 400,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 392,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 392,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 382,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 382,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 367,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 367,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 351,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 338,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 338,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 327,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 327,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 311,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 311,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 309,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 297,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 297,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 281,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 281,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 261,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 261,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 253,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 253,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 253,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 253,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 244,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 227,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 207,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 207,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 201,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 1,
+        "sec": 189,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 179,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 179,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 170,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 170,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 129,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 129,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 109,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 97,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 97,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 93,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 93,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 87,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 87,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 65,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 65,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 42,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 42,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 22,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 22,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 22,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 22,
+        "side": "away",
+        "pid": "c658f351-75cc-11f1-9795-d1fdb3712424",
+        "name": "Deonte Williams",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 22,
+        "side": "away",
+        "pid": "759e798b-410d-11f0-9f57-2902fc2f936f",
+        "name": "Harvey White",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 9,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 1,
+        "sec": 9,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 1,
+        "side": "away",
+        "pid": "759e798b-410d-11f0-9f57-2902fc2f936f",
+        "name": "Harvey White",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "END",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 80,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 156,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 156,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 412,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 1,
+        "sec": 417,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 417,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 1,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "c658f351-75cc-11f1-9795-d1fdb3712424",
+        "name": "Deonte Williams",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 600,
+        "side": "away",
+        "pid": "759e798b-410d-11f0-9f57-2902fc2f936f",
+        "name": "Harvey White",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 578,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 578,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 577,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 577,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 574,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 574,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 566,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 555,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 555,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 538,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 538,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 529,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 529,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 522,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 517,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 517,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 514,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 538,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 538,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 538,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 590,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 590,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 495,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 495,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 484,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 484,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 469,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 469,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 453,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 463,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 463,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 443,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 431,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 416,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 416,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 405,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 405,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 404,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 398,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 398,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 387,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 387,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 371,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 371,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 353,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 353,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 324,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 324,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 319,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 319,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 319,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 305,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 358,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 358,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 305,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 305,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 305,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 305,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 286,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 286,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 286,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 286,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 270,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 255,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 255,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 217,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 217,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 196,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 181,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 159,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 159,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 156,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 156,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 146,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 146,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 136,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 136,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 110,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 2,
+        "sec": 110,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 108,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 108,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 92,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 92,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 120,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 235,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 78,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 78,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 59,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 59,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 44,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 44,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 40,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 28,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 2,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 2,
+        "sec": 0,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "END",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 410,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 410,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 371,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 2,
+        "sec": 371,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 371,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 333,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 333,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 2,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "away",
+        "pid": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+        "name": "Mangok Mathiang",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 600,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 581,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 581,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 584,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 584,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 567,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 548,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 548,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 530,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 530,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 520,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 520,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 508,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 508,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 494,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 494,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 481,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 481,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 469,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 469,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 448,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 430,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 430,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 420,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 407,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 407,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 405,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 405,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 392,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 392,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 374,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 374,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 356,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 356,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 350,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "home",
+        "pid": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+        "name": "Taran Armstrong",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 340,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 304,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 304,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 281,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 266,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 266,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 263,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 263,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 263,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 263,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 247,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 247,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 246,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 327,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 327,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 516,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 516,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 246,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 246,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 230,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 211,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 211,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 211,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 211,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 204,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 204,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 196,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 196,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 181,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 3,
+        "sec": 181,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 174,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 174,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 174,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 158,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 158,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 150,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 131,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 131,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 111,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 111,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 98,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 98,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 85,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 85,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 82,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 365,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 69,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 69,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 47,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 47,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "STL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 44,
+        "side": "home",
+        "pid": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+        "name": "Ben Gold",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 25,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 25,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 1,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 5,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 3,
+        "sec": 0,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "END",
+        "pts": 0
+      },
+      {
+        "period": 3,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 592,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 578,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 578,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 578,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 578,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 578,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 564,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 564,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 558,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 558,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 528,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 528,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 524,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 524,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 510,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 496,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 496,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 476,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 476,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 462,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 462,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 447,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 445,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 428,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 428,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 428,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 428,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 420,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 420,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 403,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 403,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 393,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 393,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 600,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 600,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 377,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 377,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 355,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 355,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+        "name": "Jacob Rigoni",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 346,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 339,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 339,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 305,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 285,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 285,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "TOV",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+        "name": "Nicholas Stoddart",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 272,
+        "side": "home",
+        "pid": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+        "name": "Josh Bannan",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 249,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 249,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 249,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 249,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 241,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 233,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 233,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 233,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 233,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 233,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 221,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 205,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 205,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 176,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 156,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 156,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 141,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 141,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 141,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 186,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FTX",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 121,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 121,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 120,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 101,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 101,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 108,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 108,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 81,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 81,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 70,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FG3",
+        "pts": 3
+      },
+      {
+        "period": 4,
+        "sec": 68,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "TIMEOUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 323,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 323,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 68,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 68,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 57,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 57,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 45,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "FG2",
+        "pts": 2
+      },
+      {
+        "period": 4,
+        "sec": 45,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "AST",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 40,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 40,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "FOUL",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "FT",
+        "pts": 1
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "away",
+        "pid": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+        "name": "John Jenkins III",
+        "kind": "IN",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 35,
+        "side": "away",
+        "pid": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+        "name": "Bul Kuol",
+        "kind": "OUT",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 29,
+        "side": "home",
+        "pid": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+        "name": "Kody Stattmann",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 29,
+        "side": "away",
+        "pid": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+        "name": "Nick Rakocevic",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 9,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 9,
+        "side": "home",
+        "pid": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+        "name": "Dakota Mathias",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 4,
+        "side": "home",
+        "pid": "51027b14-410d-11f0-a609-9dbbf7342624",
+        "name": "Ben Ayre",
+        "kind": "M3",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 0,
+        "side": null,
+        "pid": "",
+        "name": "",
+        "kind": "END",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 57,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 57,
+        "side": "away",
+        "pid": "75ac7795-410d-11f0-a812-2902fc2f936f",
+        "name": "Zylan Cheatham",
+        "kind": "BLK",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 57,
+        "side": "home",
+        "pid": "6acd2470-410d-11f0-855a-9dbbf7342624",
+        "name": "Nick Marshall",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 63,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 63,
+        "side": "home",
+        "pid": "503613bd-410d-11f0-86d2-9dbbf7342624",
+        "name": "Will Magnay",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 82,
+        "side": "away",
+        "pid": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+        "name": "Isaac White",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 82,
+        "side": "away",
+        "pid": "",
+        "name": "",
+        "kind": "OREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 535,
+        "side": "away",
+        "pid": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "name": "Bryce Cotton",
+        "kind": "M2",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 535,
+        "side": "home",
+        "pid": "",
+        "name": "",
+        "kind": "DREB",
+        "pts": 0
+      },
+      {
+        "period": 4,
+        "sec": 0,
+        "kind": "END",
+        "side": null,
+        "pid": "",
+        "pts": 0
+      }
+    ],
+    "report": {
+      "key": [],
+      "keyPlayers": [],
+      "lineups": [],
+      "issues": {
+        "clock": 53,
+        "absent_player": 13,
+        "invalid_seconds": 325,
+        "unknown_score": 12
+      },
+      "counts": {
+        "home": {
+          "50da5c2e-410d-11f0-b4c1-9dbbf7342624": {
+            "points": 14,
+            "turnovers": 2,
+            "fgm": 6,
+            "fga": 11,
+            "assists": 5,
+            "steals": 0,
+            "blocks": 0
+          },
+          "2c961a5e-b0a7-11f0-a50c-29696256d6d9": {
+            "points": 17,
+            "turnovers": 0,
+            "fgm": 6,
+            "fga": 16,
+            "assists": 1,
+            "steals": 0,
+            "blocks": 0
+          },
+          "6acd2470-410d-11f0-855a-9dbbf7342624": {
+            "points": 10,
+            "turnovers": 1,
+            "fgm": 5,
+            "fga": 8,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "503613bd-410d-11f0-86d2-9dbbf7342624": {
+            "points": 11,
+            "turnovers": 1,
+            "fgm": 4,
+            "fga": 12,
+            "assists": 4,
+            "steals": 1,
+            "blocks": 0
+          },
+          "6c291b79-410d-11f0-a3af-9dbbf7342624": {
+            "points": 7,
+            "turnovers": 2,
+            "fgm": 3,
+            "fga": 7,
+            "assists": 6,
+            "steals": 2,
+            "blocks": 0
+          },
+          "6b99c9fc-410d-11f0-ba5e-9dbbf7342624": {
+            "points": 17,
+            "turnovers": 0,
+            "fgm": 5,
+            "fga": 9,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 0
+          },
+          "d802e793-5d66-11f1-bf06-3de9ffd90808": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 1,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 1
+          },
+          "51027b14-410d-11f0-a609-9dbbf7342624": {
+            "points": 5,
+            "turnovers": 0,
+            "fgm": 2,
+            "fga": 9,
+            "assists": 2,
+            "steals": 0,
+            "blocks": 0
+          },
+          "505a76d2-410d-11f0-a8c2-9dbbf7342624": {
+            "points": 2,
+            "turnovers": 1,
+            "fgm": 1,
+            "fga": 3,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "aff70461-78ad-11f0-a0a5-b53d5691d7c3": {},
+          "8dba126b-7991-11f0-8dc5-3d951dd99a45": {}
+        },
+        "away": {
+          "38c500ec-f10b-11f0-8aaf-db8065a34bd1": {
+            "points": 18,
+            "turnovers": 1,
+            "fgm": 6,
+            "fga": 17,
+            "assists": 1,
+            "steals": 1,
+            "blocks": 0
+          },
+          "aa0319fe-9a80-11f0-b3c8-412517d7cfd1": {
+            "points": 12,
+            "turnovers": 5,
+            "fgm": 4,
+            "fga": 6,
+            "assists": 2,
+            "steals": 1,
+            "blocks": 0
+          },
+          "75ac7795-410d-11f0-a812-2902fc2f936f": {
+            "points": 10,
+            "turnovers": 0,
+            "fgm": 3,
+            "fga": 6,
+            "assists": 7,
+            "steals": 0,
+            "blocks": 1
+          },
+          "50fe6371-410d-11f0-8a18-9dbbf7342624": {
+            "points": 4,
+            "turnovers": 0,
+            "fgm": 2,
+            "fga": 5,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "5000dcdc-410d-11f0-87be-9dbbf7342624": {
+            "points": 38,
+            "turnovers": 1,
+            "fgm": 12,
+            "fga": 24,
+            "assists": 7,
+            "steals": 0,
+            "blocks": 0
+          },
+          "6bc38120-410d-11f0-b42d-9dbbf7342624": {
+            "points": 2,
+            "turnovers": 0,
+            "fgm": 1,
+            "fga": 1,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "759e798b-410d-11f0-9f57-2902fc2f936f": {
+            "points": 0,
+            "turnovers": 0,
+            "fgm": 0,
+            "fga": 1,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "516ccd9a-410d-11f0-b7aa-9dbbf7342624": {
+            "points": 7,
+            "turnovers": 0,
+            "fgm": 3,
+            "fga": 7,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "75eadf37-410d-11f0-96ca-2902fc2f936f": {
+            "points": 3,
+            "turnovers": 0,
+            "fgm": 1,
+            "fga": 2,
+            "assists": 0,
+            "steals": 0,
+            "blocks": 0
+          },
+          "c658f351-75cc-11f1-9795-d1fdb3712424": {},
+          "75fe4664-410d-11f0-a67d-2902fc2f936f": {}
+        }
+      }
+    },
+    "pbpSource": "https://schedule.nbl.com.au/api/calendar/match?match=37596f75-58ad-11f1-af00-fdfc50d4d18e&league=NBL",
+    "advanced": {
+      "players": [
+        {
+          "id": "759e798b-410d-11f0-9f57-2902fc2f936f",
+          "side": "away",
+          "name": "Harvey White",
+          "seconds": 22,
+          "points": 0,
+          "usg": 124.5898916067943,
+          "eff": -1,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+          "side": "away",
+          "name": "Bryce Cotton",
+          "seconds": 2334,
+          "points": 38,
+          "usg": 33.49300839321637,
+          "eff": 35,
+          "assists": 7,
+          "turnovers": 1,
+          "ast_to": 7.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+          "side": "away",
+          "name": "John Jenkins III",
+          "seconds": 2013,
+          "points": 18,
+          "usg": 26.905970034429025,
+          "eff": 10,
+          "assists": 1,
+          "turnovers": 1,
+          "ast_to": 1.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+          "side": "away",
+          "name": "Nick Rakocevic",
+          "seconds": 1822,
+          "points": 12,
+          "usg": 20.519722652780917,
+          "eff": 25,
+          "assists": 2,
+          "turnovers": 5,
+          "ast_to": 0.4,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+          "side": "away",
+          "name": "Isaac White",
+          "seconds": 1609,
+          "points": 7,
+          "usg": 13.423805847702834,
+          "eff": 3,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "75eadf37-410d-11f0-96ca-2902fc2f936f",
+          "side": "away",
+          "name": "Jacob Rigoni",
+          "seconds": 462,
+          "points": 3,
+          "usg": 11.865703962551837,
+          "eff": 3,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "50fe6371-410d-11f0-8a18-9dbbf7342624",
+          "side": "away",
+          "name": "Bul Kuol",
+          "seconds": 1200,
+          "points": 4,
+          "usg": 11.420740063956144,
+          "eff": 2,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "75ac7795-410d-11f0-a812-2902fc2f936f",
+          "side": "away",
+          "name": "Zylan Cheatham",
+          "seconds": 2102,
+          "points": 10,
+          "usg": 10.118927828312048,
+          "eff": 24,
+          "assists": 7,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "6bc38120-410d-11f0-b42d-9dbbf7342624",
+          "side": "away",
+          "name": "Mangok Mathiang",
+          "seconds": 414,
+          "points": 2,
+          "usg": 6.620718877655735,
+          "eff": 5,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "c658f351-75cc-11f1-9795-d1fdb3712424",
+          "side": "away",
+          "name": "Deonte Williams",
+          "seconds": 22,
+          "points": 0,
+          "usg": 0.0,
+          "eff": 0,
+          "assists": 0,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "50da5c2e-410d-11f0-b4c1-9dbbf7342624",
+          "side": "home",
+          "name": "Taran Armstrong",
+          "seconds": 1181,
+          "points": 14,
+          "usg": 29.484698197653323,
+          "eff": 13,
+          "assists": 5,
+          "turnovers": 2,
+          "ast_to": 2.5,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "505a76d2-410d-11f0-a8c2-9dbbf7342624",
+          "side": "home",
+          "name": "Nicholas Stoddart",
+          "seconds": 372,
+          "points": 2,
+          "usg": 28.801843317972352,
+          "eff": 0,
+          "assists": 0,
+          "turnovers": 1,
+          "ast_to": 0.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "51027b14-410d-11f0-a609-9dbbf7342624",
+          "side": "home",
+          "name": "Ben Ayre",
+          "seconds": 1046,
+          "points": 5,
+          "usg": 24.173723026495495,
+          "eff": 0,
+          "assists": 2,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "503613bd-410d-11f0-86d2-9dbbf7342624",
+          "side": "home",
+          "name": "Will Magnay",
+          "seconds": 1847,
+          "points": 11,
+          "usg": 22.681568566787842,
+          "eff": 16,
+          "assists": 4,
+          "turnovers": 1,
+          "ast_to": 4.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "2c961a5e-b0a7-11f0-a50c-29696256d6d9",
+          "side": "home",
+          "name": "Dakota Mathias",
+          "seconds": 2158,
+          "points": 17,
+          "usg": 21.498080233019994,
+          "eff": 13,
+          "assists": 1,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+          "side": "home",
+          "name": "Kody Stattmann",
+          "seconds": 1653,
+          "points": 17,
+          "usg": 17.4358309567021,
+          "eff": 18,
+          "assists": 1,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "6c291b79-410d-11f0-a3af-9dbbf7342624",
+          "side": "home",
+          "name": "Josh Bannan",
+          "seconds": 1471,
+          "points": 7,
+          "usg": 17.189472661940375,
+          "eff": 12,
+          "assists": 6,
+          "turnovers": 2,
+          "ast_to": 3.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "6acd2470-410d-11f0-855a-9dbbf7342624",
+          "side": "home",
+          "name": "Nick Marshall",
+          "seconds": 1489,
+          "points": 10,
+          "usg": 16.19015638491797,
+          "eff": 13,
+          "assists": 2,
+          "turnovers": 1,
+          "ast_to": 2.0,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        },
+        {
+          "id": "d802e793-5d66-11f1-bf06-3de9ffd90808",
+          "side": "home",
+          "name": "Ben Gold",
+          "seconds": 783,
+          "points": 0,
+          "usg": 3.420908593322387,
+          "eff": 4,
+          "assists": 1,
+          "turnovers": 0,
+          "ast_to": null,
+          "potential_assists": null,
+          "passes_made": null,
+          "passes_received": null,
+          "secondary_assists": null,
+          "vorp": null
+        }
+      ],
+      "benchmark": {
+        "id": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+        "side": "away",
+        "name": "Bryce Cotton",
+        "seconds": 2334,
+        "points": 38,
+        "usg": 33.49300839321637,
+        "eff": 35,
+        "assists": 7,
+        "turnovers": 1,
+        "ast_to": 7.0,
+        "potential_assists": null,
+        "passes_made": null,
+        "passes_received": null,
+        "secondary_assists": null,
+        "vorp": null
+      },
+      "observation": {
+        "teams": {
+          "home": {
+            "ts": 50.242130750605334,
+            "fta_rate": 19.736842105263158,
+            "assisted_fg_pct": 68.75,
+            "ft_points_pct": 10.843373493975903,
+            "efg": 48.68421052631579,
+            "three_attempt_pct": 40.78947368421053,
+            "three_points_pct": 36.144578313253014,
+            "oreb_pct": 28.26086956521739,
+            "dreb_pct": 71.05263157894737,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": 108.38338991903892,
+            "tov_pct_est": 9.140767824497258,
+            "source_counts": {
+              "points": 83,
+              "fgm": 32,
+              "fga": 76,
+              "three_made": 10,
+              "three_attempted": 31,
+              "ftm": 9,
+              "fta": 15,
+              "assists": 22,
+              "turnovers": 7,
+              "offensive_rebounds": 13,
+              "defensive_rebounds": 27
+            }
+          },
+          "away": {
+            "ts": 59.07491201608848,
+            "fta_rate": 34.78260869565217,
+            "assisted_fg_pct": 53.125,
+            "ft_points_pct": 21.27659574468085,
+            "efg": 53.6231884057971,
+            "three_attempt_pct": 40.57971014492754,
+            "three_points_pct": 31.914893617021278,
+            "oreb_pct": 28.94736842105263,
+            "dreb_pct": 71.73913043478261,
+            "paint_points": null,
+            "second_chance_points": null,
+            "fast_break_points": null,
+            "off_rating_est": 122.74745364324889,
+            "tov_pct_est": 10.446591799425438,
+            "source_counts": {
+              "points": 94,
+              "fgm": 32,
+              "fga": 69,
+              "three_made": 10,
+              "three_attempted": 28,
+              "ftm": 20,
+              "fta": 24,
+              "assists": 17,
+              "turnovers": 8,
+              "offensive_rebounds": 11,
+              "defensive_rebounds": 33
+            }
+          }
+        },
+        "possessions_est": 76.58,
+        "regulation_minutes": 40.0,
+        "warnings": [],
+        "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+      },
+      "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+      "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+      "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+      "ato": {
+        "records": [
+          {
+            "period": 2,
+            "timeout_sec": 514,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 0,
+            "turnovers": 0,
+            "finisher": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 305,
+            "timeout_side": "home",
+            "offense": "away",
+            "defense": "home",
+            "points": 0,
+            "turnovers": 1,
+            "finisher": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 2,
+            "timeout_sec": 92,
+            "timeout_side": "away",
+            "offense": "home",
+            "defense": "away",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "503613bd-410d-11f0-86d2-9dbbf7342624",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 3,
+            "timeout_sec": 246,
+            "timeout_side": "home",
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 3,
+            "timeout_sec": 82,
+            "timeout_side": "away",
+            "offense": null,
+            "defense": null,
+            "points": 0,
+            "turnovers": 0,
+            "finisher": null,
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 393,
+            "timeout_side": "home",
+            "offense": "home",
+            "defense": "away",
+            "points": 3,
+            "turnovers": 0,
+            "finisher": "6b99c9fc-410d-11f0-ba5e-9dbbf7342624",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 141,
+            "timeout_side": "away",
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "5000dcdc-410d-11f0-87be-9dbbf7342624",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          },
+          {
+            "period": 4,
+            "timeout_sec": 68,
+            "timeout_side": "home",
+            "offense": "away",
+            "defense": "home",
+            "points": 2,
+            "turnovers": 0,
+            "finisher": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
+            "inbounder": null,
+            "receiver": null,
+            "eligible": false,
+            "exclusion": "逐球得分、時間或失誤驗證不足"
+          }
+        ],
+        "summary": [
+          {
+            "side": "home",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          },
+          {
+            "side": "away",
+            "attack_n": 0,
+            "attack_success": 0,
+            "defense_n": 0,
+            "defense_success": 0,
+            "points": 0,
+            "turnovers": 0
+          }
+        ],
+        "excluded": 8,
+        "total": 8
+      }
+    }
+  },
   "cba:100110963": {
     "league": "cba",
     "id": "100110963",
@@ -3350994,6 +3356860,101 @@
     ],
     "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110807&date=2026-12-20&isToMatch=0",
     "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第16轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110813": {
+    "league": "cba",
+    "id": "100110813",
+    "date": "2026-12-21",
+    "home": "北京控股",
+    "away": "浙江浙商证券",
+    "score": [
+      68,
+      83
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110813&date=2026-12-21&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第16轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110822": {
+    "league": "cba",
+    "id": "100110822",
+    "date": "2026-12-21",
+    "home": "福建晋江文旅",
+    "away": "南京同曦宙光",
+    "score": [
+      98,
+      87
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110822&date=2026-12-21&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第16轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110825": {
+    "league": "cba",
+    "id": "100110825",
+    "date": "2026-12-21",
+    "home": "四川锦城",
+    "away": "广东东阳光",
+    "score": [
+      70,
+      86
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110825&date=2026-12-21&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第16轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110832": {
+    "league": "cba",
+    "id": "100110832",
+    "date": "2026-12-21",
+    "home": "浙江稠州金租",
+    "away": "山西汾酒",
+    "score": [
+      103,
+      91
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110832&date=2026-12-21&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第16轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110830": {
+    "league": "cba",
+    "id": "100110830",
+    "date": "2026-12-21",
+    "home": "新疆广汇能源",
+    "away": "广州智都集团",
+    "score": [
+      83,
+      87
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110830&date=2026-12-21&isToMatch=0",
+    "time": "20:00",
     "complete": true,
     "competition": "常规赛第16轮",
     "season": 2026,
