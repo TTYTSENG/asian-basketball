@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T03:20:45+08:00",
-  "asOf": "2026-12-28",
+  "generatedAt": "2026-12-29T08:00:34+08:00",
+  "asOf": "2026-12-29",
   "leagues": [
     {
       "id": "tpbl",
@@ -8431,7 +8431,7 @@
           "quality": "逐球與官方比分／個人主要數據已對帳。 官方事件時間不一致，按事件順序校正 16 筆；共同上場時間為重建值。"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     },
     {
       "id": "plg",
@@ -12068,7 +12068,7 @@
           "quality": "資料驗證限制：陣容不明的得分事件 59、陣容人數不足的秒數 1376、球員得分不符 1、球員命中數不符 1、球員出手數不符 3、球員失誤紀錄不符 3；受影響指標停止判定。 官方事件時間不一致，按事件順序校正 3 筆；共同上場時間為重建值。"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     },
     {
       "id": "b",
@@ -37975,121 +37975,13 @@
           "quality": "逐球與官方比分／個人主要數據已對帳。"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     },
     {
       "id": "cba",
       "name": "CBA",
       "source": "https://www.cbaleague.com/data/",
       "upcoming": [
-        {
-          "league": "cba",
-          "id": "100110578",
-          "date": "2026-12-28",
-          "home": "山东高速",
-          "away": "辽宁本钢",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110578&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110581",
-          "date": "2026-12-28",
-          "home": "四川锦城",
-          "away": "北京首钢",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110581&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110587",
-          "date": "2026-12-28",
-          "home": "北京控股",
-          "away": "广东东阳光",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110587&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110592",
-          "date": "2026-12-28",
-          "home": "天津先行者",
-          "away": "长白山恩都里",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110592&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110595",
-          "date": "2026-12-28",
-          "home": "山西汾酒",
-          "away": "福建晋江文旅",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110595&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110597",
-          "date": "2026-12-28",
-          "home": "浙江浙商证券",
-          "away": "青岛崂山啤酒",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110597&date=2026-12-28&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
         {
           "league": "cba",
           "id": "100110603",
@@ -38274,203 +38166,18 @@
       "recent": [
         {
           "league": "cba",
-          "id": "100110575",
-          "date": "2026-12-27",
-          "home": "上海久事",
-          "away": "新疆广汇能源",
-          "score": [
-            98,
-            97
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110575&date=2026-12-27&isToMatch=0",
-          "time": "19:35",
-          "complete": true,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": 4,
-          "analysisOnly": true,
-          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [],
-          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
-        },
-        {
-          "league": "cba",
-          "id": "100110572",
-          "date": "2026-12-27",
-          "home": "浙江稠州金租",
-          "away": "宁波町渥",
-          "score": [
-            98,
-            79
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110572&date=2026-12-27&isToMatch=0",
-          "time": "19:35",
-          "complete": true,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": 4,
-          "analysisOnly": true,
-          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [],
-          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
-        },
-        {
-          "league": "cba",
-          "id": "100110568",
-          "date": "2026-12-27",
-          "home": "深圳马可波罗",
-          "away": "南京同曦宙光",
-          "score": [
-            97,
-            85
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110568&date=2026-12-27&isToMatch=0",
-          "time": "19:35",
-          "complete": true,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": 4,
-          "analysisOnly": true,
-          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [],
-          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
-        },
-        {
-          "league": "cba",
-          "id": "100110566",
-          "date": "2026-12-27",
-          "home": "江苏肯帝亚",
-          "away": "广州智都集团",
-          "score": [
-            81,
-            84
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110566&date=2026-12-27&isToMatch=0",
-          "time": "19:35",
-          "complete": true,
-          "competition": "常规赛第19轮",
-          "season": 2026,
-          "quarter": 4,
-          "analysisOnly": true,
-          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [],
-          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
-        },
-        {
-          "league": "cba",
-          "id": "100110912",
-          "date": "2026-12-26",
-          "home": "北京首钢",
-          "away": "广东东阳光",
-          "score": [
-            128,
-            104
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110912&date=2026-12-26&isToMatch=0",
-          "time": "19:35",
-          "complete": true,
-          "competition": "常规赛第18轮",
-          "season": 2026,
-          "quarter": 4,
-          "analysisOnly": true,
-          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [],
-          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
-        },
-        {
-          "league": "cba",
-          "id": "100110908",
-          "date": "2026-12-26",
-          "home": "山西汾酒",
+          "id": "100110597",
+          "date": "2026-12-28",
+          "home": "浙江浙商证券",
           "away": "青岛崂山啤酒",
           "score": [
-            105,
-            95
+            84,
+            100
           ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110908&date=2026-12-26&isToMatch=0",
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110597&date=2026-12-28&isToMatch=0",
           "time": "19:35",
           "complete": true,
-          "competition": "常规赛第18轮",
+          "competition": "常规赛第19轮",
           "season": 2026,
           "quarter": 4,
           "analysisOnly": true,
@@ -38496,18 +38203,166 @@
         },
         {
           "league": "cba",
-          "id": "100110904",
-          "date": "2026-12-26",
-          "home": "长白山恩都里",
-          "away": "北京控股",
+          "id": "100110595",
+          "date": "2026-12-28",
+          "home": "山西汾酒",
+          "away": "福建晋江文旅",
           "score": [
-            67,
-            89
+            99,
+            68
           ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110904&date=2026-12-26&isToMatch=0",
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110595&date=2026-12-28&isToMatch=0",
           "time": "19:35",
           "complete": true,
-          "competition": "常规赛第18轮",
+          "competition": "常规赛第19轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110592",
+          "date": "2026-12-28",
+          "home": "天津先行者",
+          "away": "长白山恩都里",
+          "score": [
+            106,
+            97
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110592&date=2026-12-28&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第19轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110587",
+          "date": "2026-12-28",
+          "home": "北京控股",
+          "away": "广东东阳光",
+          "score": [
+            97,
+            82
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110587&date=2026-12-28&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第19轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110581",
+          "date": "2026-12-28",
+          "home": "四川锦城",
+          "away": "北京首钢",
+          "score": [
+            76,
+            109
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110581&date=2026-12-28&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第19轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110578",
+          "date": "2026-12-28",
+          "home": "山东高速",
+          "away": "辽宁本钢",
+          "score": [
+            96,
+            112
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110578&date=2026-12-28&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第19轮",
           "season": 2026,
           "quarter": 4,
           "analysisOnly": true,
@@ -38532,8 +38387,8 @@
           "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00",
-      "error": "7 場詳細統計尚未取得；將在下次更新重試。"
+      "lastSuccess": "2026-12-29T08:00:34+08:00",
+      "error": "6 場詳細統計尚未取得；將在下次更新重試。"
     },
     {
       "id": "nbl",
@@ -38710,6 +38565,25 @@
           "periodSeconds": 600,
           "homeId": "f8185bc5-2674-4293-a2a7-aeb8c7549b30",
           "awayId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803"
+        },
+        {
+          "league": "nbl",
+          "id": "3778a221-58ad-11f1-93c2-61e38b2284ba",
+          "date": "2027-01-04",
+          "home": "Sydney Kings",
+          "away": "Tasmania JackJumpers",
+          "score": [
+            null,
+            null
+          ],
+          "source": "https://schedule.nbl.com.au/match?league=NBL&match=3778a221-58ad-11f1-93c2-61e38b2284ba&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
+          "time": "16:30",
+          "complete": false,
+          "season": "2026–27",
+          "competition": "澳洲 NBL",
+          "periodSeconds": 600,
+          "homeId": "39fc4268-0cdf-455f-9ca1-12e344064000",
+          "awayId": "0602b1bc-8dfb-488c-ac11-7895de1a7556"
         }
       ],
       "recent": [
@@ -41992,7 +41866,7 @@
           "quality": "資料驗證限制：事件時間倒退 39、出手球員不在重建陣容 6、缺少事件時間 2；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     }
   ],
   "news": [
@@ -42013,29 +41887,29 @@
           "url": "https://www.easl.basketball/news/game-recap-alvark-tokyo-pulls-away-late-to-overcome-spirited-south-gobi-broncos"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     },
     {
       "name": "CBA",
       "source": "https://www.cbaleague.com/#/news",
       "items": [
         {
+          "title": "CBA常规赛数据前瞻：江苏肯帝亚VS新疆广汇能源（12月29日）",
+          "url": "https://www.cbaleague.com/#/news/detail/e81937619e",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "CBA常规赛数据前瞻：深圳马可波罗VS宁波町渥（12月29日）",
+          "url": "https://www.cbaleague.com/#/news/detail/110590a836",
+          "date": "2026-12-28"
+        },
+        {
           "title": "CBA常规赛数据前瞻：北京控股VS广东东阳光（12月28日）",
           "url": "https://www.cbaleague.com/#/news/detail/11bbf74746",
           "date": "2026-12-27"
-        },
-        {
-          "title": "CBA常规赛数据前瞻：山东高速VS辽宁本钢（12月28日）",
-          "url": "https://www.cbaleague.com/#/news/detail/dda66fe23c",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "CBA常规赛数据前瞻：山西汾酒VS福建晋江文旅（12月28日）",
-          "url": "https://www.cbaleague.com/#/news/detail/cb3130ea49",
-          "date": "2026-12-27"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     },
     {
       "name": "FIBA 亞洲賽事",
@@ -42054,7 +41928,7 @@
           "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-asian-qualifiers/news/2027-wcq-asia-november-29-game-center"
         }
       ],
-      "lastSuccess": "2026-12-28T03:20:45+08:00"
+      "lastSuccess": "2026-12-29T08:00:34+08:00"
     }
   ],
   "guides": [
@@ -42294,12 +42168,11 @@
     }
   ],
   "errors": [
-    "cba:100110572",
-    "cba:100110575",
-    "cba:100110568",
-    "cba:100110566",
-    "cba:100110908",
-    "cba:100110912",
-    "cba:100110904"
+    "cba:100110595",
+    "cba:100110597",
+    "cba:100110592",
+    "cba:100110587",
+    "cba:100110581",
+    "cba:100110578"
   ]
 }

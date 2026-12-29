@@ -3595327,5 +3595327,119 @@
     "quarter": 4,
     "analysisOnly": true,
     "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110578": {
+    "league": "cba",
+    "id": "100110578",
+    "date": "2026-12-28",
+    "home": "山东高速",
+    "away": "辽宁本钢",
+    "score": [
+      96,
+      112
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110578&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110581": {
+    "league": "cba",
+    "id": "100110581",
+    "date": "2026-12-28",
+    "home": "四川锦城",
+    "away": "北京首钢",
+    "score": [
+      76,
+      109
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110581&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110587": {
+    "league": "cba",
+    "id": "100110587",
+    "date": "2026-12-28",
+    "home": "北京控股",
+    "away": "广东东阳光",
+    "score": [
+      97,
+      82
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110587&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110592": {
+    "league": "cba",
+    "id": "100110592",
+    "date": "2026-12-28",
+    "home": "天津先行者",
+    "away": "长白山恩都里",
+    "score": [
+      106,
+      97
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110592&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110595": {
+    "league": "cba",
+    "id": "100110595",
+    "date": "2026-12-28",
+    "home": "山西汾酒",
+    "away": "福建晋江文旅",
+    "score": [
+      99,
+      68
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110595&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
+  },
+  "cba:100110597": {
+    "league": "cba",
+    "id": "100110597",
+    "date": "2026-12-28",
+    "home": "浙江浙商证券",
+    "away": "青岛崂山啤酒",
+    "score": [
+      84,
+      100
+    ],
+    "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110597&date=2026-12-28&isToMatch=0",
+    "time": "19:35",
+    "complete": true,
+    "competition": "常规赛第19轮",
+    "season": 2026,
+    "quarter": 4,
+    "analysisOnly": true,
+    "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: "
   }
 }
