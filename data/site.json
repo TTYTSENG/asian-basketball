@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:00:34+08:00",
-  "asOf": "2026-12-29",
+  "generatedAt": "2026-12-30T05:40:28+08:00",
+  "asOf": "2026-12-30",
   "leagues": [
     {
       "id": "tpbl",
@@ -8431,7 +8431,7 @@
           "quality": "逐球與官方比分／個人主要數據已對帳。 官方事件時間不一致，按事件順序校正 16 筆；共同上場時間為重建值。"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     },
     {
       "id": "plg",
@@ -12068,7 +12068,7 @@
           "quality": "資料驗證限制：陣容不明的得分事件 59、陣容人數不足的秒數 1376、球員得分不符 1、球員命中數不符 1、球員出手數不符 3、球員失誤紀錄不符 3；受影響指標停止判定。 官方事件時間不一致，按事件順序校正 3 筆；共同上場時間為重建值。"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     },
     {
       "id": "b",
@@ -37975,49 +37975,13 @@
           "quality": "逐球與官方比分／個人主要數據已對帳。"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     },
     {
       "id": "cba",
       "name": "CBA",
       "source": "https://www.cbaleague.com/data/",
       "upcoming": [
-        {
-          "league": "cba",
-          "id": "100110603",
-          "date": "2026-12-29",
-          "home": "深圳马可波罗",
-          "away": "宁波町渥",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110603&date=2026-12-29&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第20轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
-        {
-          "league": "cba",
-          "id": "100110605",
-          "date": "2026-12-29",
-          "home": "江苏肯帝亚",
-          "away": "新疆广汇能源",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110605&date=2026-12-29&isToMatch=0",
-          "time": "19:35",
-          "complete": false,
-          "competition": "常规赛第20轮",
-          "season": 2026,
-          "quarter": null,
-          "analysisOnly": true
-        },
         {
           "league": "cba",
           "id": "100110615",
@@ -38164,6 +38128,80 @@
         }
       ],
       "recent": [
+        {
+          "league": "cba",
+          "id": "100110605",
+          "date": "2026-12-29",
+          "home": "江苏肯帝亚",
+          "away": "新疆广汇能源",
+          "score": [
+            98,
+            74
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110605&date=2026-12-29&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第20轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
+        {
+          "league": "cba",
+          "id": "100110603",
+          "date": "2026-12-29",
+          "home": "深圳马可波罗",
+          "away": "宁波町渥",
+          "score": [
+            93,
+            84
+          ],
+          "source": "https://www.cbaleague.com/data/#/gameReport?scheduleId=100110603&date=2026-12-29&isToMatch=0",
+          "time": "19:35",
+          "complete": true,
+          "competition": "常规赛第20轮",
+          "season": 2026,
+          "quarter": 4,
+          "analysisOnly": true,
+          "detailError": "CBA official endpoint unavailable: /api/player-match-datas/data-count: HTTP Error 500: ",
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "沒有符合門檻的得分變化，或球員之前三場實際出賽資料不足。門檻：本場至少十分鐘，得分相差至少八分。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [],
+          "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
+        },
         {
           "league": "cba",
           "id": "100110597",
@@ -38387,33 +38425,14 @@
           "quality": "資料驗證限制：尚未取得逐球資料；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00",
-      "error": "6 場詳細統計尚未取得；將在下次更新重試。"
+      "lastSuccess": "2026-12-30T05:40:28+08:00",
+      "error": "8 場詳細統計尚未取得；將在下次更新重試。"
     },
     {
       "id": "nbl",
       "name": "澳洲 NBL",
       "source": "https://schedule.nbl.com.au/nbl/",
       "upcoming": [
-        {
-          "league": "nbl",
-          "id": "37699500-58ad-11f1-888a-e79a703f0b90",
-          "date": "2026-12-29",
-          "home": "Sydney Kings",
-          "away": "Melbourne United",
-          "score": [
-            null,
-            null
-          ],
-          "source": "https://schedule.nbl.com.au/match?league=NBL&match=37699500-58ad-11f1-888a-e79a703f0b90&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
-          "time": "16:30",
-          "complete": false,
-          "season": "2026–27",
-          "competition": "澳洲 NBL",
-          "periodSeconds": 600,
-          "homeId": "39fc4268-0cdf-455f-9ca1-12e344064000",
-          "awayId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803"
-        },
         {
           "league": "nbl",
           "id": "376b0d82-58ad-11f1-ba1c-11cc539397b9",
@@ -38587,6 +38606,687 @@
         }
       ],
       "recent": [
+        {
+          "league": "nbl",
+          "id": "37699500-58ad-11f1-888a-e79a703f0b90",
+          "date": "2026-12-29",
+          "home": "Sydney Kings",
+          "away": "Melbourne United",
+          "score": [
+            109,
+            97
+          ],
+          "source": "https://schedule.nbl.com.au/match?league=NBL&match=37699500-58ad-11f1-888a-e79a703f0b90&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
+          "time": "16:30",
+          "complete": true,
+          "season": "2026–27",
+          "competition": "澳洲 NBL",
+          "periodSeconds": 600,
+          "homeId": "39fc4268-0cdf-455f-9ca1-12e344064000",
+          "awayId": "41c8f340-4d0a-4d68-a3c7-1b31f643f803",
+          "statsSource": "https://schedule.nbl.com.au/api/calendar/match?match=37699500-58ad-11f1-888a-e79a703f0b90&league=NBL",
+          "stats": {
+            "home": {
+              "points": 109,
+              "fgm": 37,
+              "fga": 76,
+              "turnovers": 8,
+              "ftm": 30,
+              "fta": 37,
+              "seconds": 12000.0,
+              "assists": 23,
+              "rebounds": 47,
+              "steals": 3,
+              "blocks": 6,
+              "three_made": 5,
+              "three_attempted": 21,
+              "offensive_rebounds": 9,
+              "defensive_rebounds": 38
+            },
+            "away": {
+              "points": 97,
+              "fgm": 31,
+              "fga": 80,
+              "turnovers": 9,
+              "ftm": 20,
+              "fta": 24,
+              "seconds": 12000.0,
+              "assists": 28,
+              "rebounds": 44,
+              "steals": 5,
+              "blocks": 8,
+              "three_made": 15,
+              "three_attempted": 43,
+              "offensive_rebounds": 12,
+              "defensive_rebounds": 32
+            }
+          },
+          "pbpSource": "https://schedule.nbl.com.au/api/calendar/match?match=37699500-58ad-11f1-888a-e79a703f0b90&league=NBL",
+          "advanced": {
+            "players": [
+              {
+                "id": "31e82976-9511-11f1-9cd2-1beb336ac7cf",
+                "side": "away",
+                "name": "Cole Anthony",
+                "seconds": 951,
+                "points": 9,
+                "usg": 32.648384754116854,
+                "eff": 11,
+                "assists": 5,
+                "turnovers": 1,
+                "ast_to": 5.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "6b8e8e38-410d-11f0-9505-9dbbf7342624",
+                "side": "away",
+                "name": "Ian Clark",
+                "seconds": 1254,
+                "points": 10,
+                "usg": 24.75966020826565,
+                "eff": 3,
+                "assists": 2,
+                "turnovers": 2,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "4ffc9a37-410d-11f0-9ecf-9dbbf7342624",
+                "side": "away",
+                "name": "Sam Waardenburg",
+                "seconds": 1148,
+                "points": 11,
+                "usg": 24.69401953963292,
+                "eff": 6,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "32546154-8ba9-11f1-b556-fd74b92fc3f0",
+                "side": "away",
+                "name": "Josh Oduro",
+                "seconds": 1755,
+                "points": 17,
+                "usg": 23.130835505283073,
+                "eff": 22,
+                "assists": 1,
+                "turnovers": 2,
+                "ast_to": 0.5,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "2c113c45-410d-11f0-b2cc-975350631782",
+                "side": "away",
+                "name": "Shea Ili",
+                "seconds": 802,
+                "points": 8,
+                "usg": 21.040207837176848,
+                "eff": 8,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "511ee5ca-410d-11f0-94cf-9dbbf7342624",
+                "side": "away",
+                "name": "Luke Travers",
+                "seconds": 1695,
+                "points": 16,
+                "usg": 20.991477545447758,
+                "eff": 21,
+                "assists": 4,
+                "turnovers": 2,
+                "ast_to": 2.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "6bd99e72-410d-11f0-a767-9dbbf7342624",
+                "side": "away",
+                "name": "Malith Machar",
+                "seconds": 1071,
+                "points": 8,
+                "usg": 15.755599146046524,
+                "eff": 10,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "45fa69e6-410d-11f0-9e4d-27e2b3b3df3f",
+                "side": "away",
+                "name": "Tom Wilson",
+                "seconds": 1309,
+                "points": 12,
+                "usg": 14.732508292407141,
+                "eff": 15,
+                "assists": 3,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "1fe0ad8a-410d-11f0-8cb0-dd70d1fc0253",
+                "side": "away",
+                "name": "Joe Ingles",
+                "seconds": 1219,
+                "points": 6,
+                "usg": 12.735280517294965,
+                "eff": 15,
+                "assists": 10,
+                "turnovers": 1,
+                "ast_to": 10.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "50aedc0e-410d-11f0-94c9-9dbbf7342624",
+                "side": "away",
+                "name": "Fabijan Krslovic",
+                "seconds": 439,
+                "points": 0,
+                "usg": 10.982262730501677,
+                "eff": 1,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "504cbdb1-410d-11f0-bcfd-9dbbf7342624",
+                "side": "away",
+                "name": "Kyle Bowen",
+                "seconds": 357,
+                "points": 0,
+                "usg": 0.0,
+                "eff": 5,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "21088b2e-a4fc-11f1-932f-51ce94022040",
+                "side": "home",
+                "name": "Bailey Hanson",
+                "seconds": 95,
+                "points": 2,
+                "usg": 83.63949362836688,
+                "eff": -1,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "7655efe3-410d-11f0-aed6-2902fc2f936f",
+                "side": "home",
+                "name": "Kendric Davis",
+                "seconds": 2174,
+                "points": 26,
+                "usg": 25.408157985607183,
+                "eff": 30,
+                "assists": 11,
+                "turnovers": 1,
+                "ast_to": 11.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "71284865-a022-11f1-af36-1f5b69d0e3d5",
+                "side": "home",
+                "name": "Lachlan Bofinger",
+                "seconds": 95,
+                "points": 0,
+                "usg": 25.19261856276111,
+                "eff": -1,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "96b6920e-9529-11f1-8aa6-e7683316fd38",
+                "side": "home",
+                "name": "Peitok Machar",
+                "seconds": 95,
+                "points": 2,
+                "usg": 25.19261856276111,
+                "eff": 3,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "51366849-410d-11f0-abf9-9dbbf7342624",
+                "side": "home",
+                "name": "Xavier Cooks",
+                "seconds": 1725,
+                "points": 25,
+                "usg": 23.530635958446783,
+                "eff": 37,
+                "assists": 6,
+                "turnovers": 2,
+                "ast_to": 3.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "2c03e41a-410d-11f0-9a5c-975350631782",
+                "side": "home",
+                "name": "Torrey Craig",
+                "seconds": 1780,
+                "points": 17,
+                "usg": 21.781707847241208,
+                "eff": 18,
+                "assists": 2,
+                "turnovers": 1,
+                "ast_to": 2.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "044adabe-9b71-11f1-a2d2-a32bccc9188e",
+                "side": "home",
+                "name": "Andrew Carr",
+                "seconds": 1089,
+                "points": 11,
+                "usg": 19.515604242006685,
+                "eff": 15,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "6bac60d0-410d-11f0-939f-9dbbf7342624",
+                "side": "home",
+                "name": "Makuach Maluach",
+                "seconds": 1105,
+                "points": 5,
+                "usg": 18.020131866069125,
+                "eff": 5,
+                "assists": 1,
+                "turnovers": 1,
+                "ast_to": 1.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "76279bf1-410d-11f0-97a3-2902fc2f936f",
+                "side": "home",
+                "name": "Jason Spurgin",
+                "seconds": 1127,
+                "points": 9,
+                "usg": 16.479146765277278,
+                "eff": 14,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "9a8c42a6-6848-11f1-86bb-41d158e8eeb9",
+                "side": "home",
+                "name": "Jayden Stone",
+                "seconds": 689,
+                "points": 5,
+                "usg": 15.422709012732422,
+                "eff": 5,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "77a99be3-410d-11f0-b289-2902fc2f936f",
+                "side": "home",
+                "name": "Harry Wessels",
+                "seconds": 176,
+                "points": 0,
+                "usg": 13.5982884287631,
+                "eff": 1,
+                "assists": 0,
+                "turnovers": 1,
+                "ast_to": 0.0,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "50741940-410d-11f0-8ccd-9dbbf7342624",
+                "side": "home",
+                "name": "Tyler Robertson",
+                "seconds": 1111,
+                "points": 4,
+                "usg": 11.460260505508069,
+                "eff": 1,
+                "assists": 1,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              },
+              {
+                "id": "3d90487d-78c8-11f0-97f8-a75e0a32dc9a",
+                "side": "home",
+                "name": "Mawot Mag",
+                "seconds": 739,
+                "points": 3,
+                "usg": 9.71569186791193,
+                "eff": 2,
+                "assists": 0,
+                "turnovers": 0,
+                "ast_to": null,
+                "potential_assists": null,
+                "passes_made": null,
+                "passes_received": null,
+                "secondary_assists": null,
+                "vorp": null
+              }
+            ],
+            "benchmark": {
+              "id": "51366849-410d-11f0-abf9-9dbbf7342624",
+              "side": "home",
+              "name": "Xavier Cooks",
+              "seconds": 1725,
+              "points": 25,
+              "usg": 23.530635958446783,
+              "eff": 37,
+              "assists": 6,
+              "turnovers": 2,
+              "ast_to": 3.0,
+              "potential_assists": null,
+              "passes_made": null,
+              "passes_received": null,
+              "secondary_assists": null,
+              "vorp": null
+            },
+            "observation": {
+              "teams": {
+                "home": {
+                  "ts": 59.05938448201127,
+                  "fta_rate": 48.68421052631579,
+                  "assisted_fg_pct": 62.16216216216216,
+                  "ft_points_pct": 27.522935779816514,
+                  "efg": 51.973684210526315,
+                  "three_attempt_pct": 27.63157894736842,
+                  "three_points_pct": 13.761467889908257,
+                  "oreb_pct": 21.951219512195124,
+                  "dreb_pct": 76.0,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": 121.89666741221203,
+                  "tov_pct_est": 8.946544397226571,
+                  "source_counts": {
+                    "points": 109,
+                    "fgm": 37,
+                    "fga": 76,
+                    "three_made": 5,
+                    "three_attempted": 21,
+                    "ftm": 30,
+                    "fta": 37,
+                    "assists": 23,
+                    "turnovers": 8,
+                    "offensive_rebounds": 9,
+                    "defensive_rebounds": 38
+                  }
+                },
+                "away": {
+                  "ts": 53.55565371024735,
+                  "fta_rate": 30.0,
+                  "assisted_fg_pct": 90.3225806451613,
+                  "ft_points_pct": 20.61855670103093,
+                  "efg": 48.125,
+                  "three_attempt_pct": 53.75,
+                  "three_points_pct": 46.391752577319586,
+                  "oreb_pct": 24.0,
+                  "dreb_pct": 78.04878048780488,
+                  "paint_points": null,
+                  "second_chance_points": null,
+                  "fast_break_points": null,
+                  "off_rating_est": 108.47685081637218,
+                  "tov_pct_est": 10.064862446879893,
+                  "source_counts": {
+                    "points": 97,
+                    "fgm": 31,
+                    "fga": 80,
+                    "three_made": 15,
+                    "three_attempted": 43,
+                    "ftm": 20,
+                    "fta": 24,
+                    "assists": 28,
+                    "turnovers": 9,
+                    "offensive_rebounds": 12,
+                    "defensive_rebounds": 32
+                  }
+                }
+              },
+              "possessions_est": 89.42,
+              "regulation_minutes": 40.0,
+              "warnings": [],
+              "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
+            },
+            "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
+            "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
+            "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
+            "ato": {
+              "records": [
+                {
+                  "period": 2,
+                  "timeout_sec": 259,
+                  "timeout_side": "away",
+                  "offense": null,
+                  "defense": null,
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": null,
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 2,
+                  "timeout_sec": 353,
+                  "timeout_side": "home",
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "50741940-410d-11f0-8ccd-9dbbf7342624",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 3,
+                  "timeout_sec": 158,
+                  "timeout_side": "home",
+                  "offense": "home",
+                  "defense": "away",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "51366849-410d-11f0-abf9-9dbbf7342624",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 477,
+                  "timeout_side": "home",
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "1fe0ad8a-410d-11f0-8cb0-dd70d1fc0253",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                },
+                {
+                  "period": 4,
+                  "timeout_sec": 322,
+                  "timeout_side": "away",
+                  "offense": "away",
+                  "defense": "home",
+                  "points": 0,
+                  "turnovers": 0,
+                  "finisher": "511ee5ca-410d-11f0-94cf-9dbbf7342624",
+                  "inbounder": null,
+                  "receiver": null,
+                  "eligible": false,
+                  "exclusion": "逐球得分、時間或失誤驗證不足"
+                }
+              ],
+              "summary": [
+                {
+                  "side": "home",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                },
+                {
+                  "side": "away",
+                  "attack_n": 0,
+                  "attack_success": 0,
+                  "defense_n": 0,
+                  "defense_success": 0,
+                  "points": 0,
+                  "turnovers": 0
+                }
+              ],
+              "excluded": 5,
+              "total": 5
+            }
+          },
+          "analysis": [
+            [
+              "第四節最後五分鐘的關鍵球員",
+              "逐球資料或比分驗證不足，暫不判定。"
+            ],
+            [
+              "五人組合與個人近三場",
+              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
+            ],
+            [
+              "球員特殊變化提示",
+              "Cole Anthony 本場 9 分，較之前三場平均 23.0 分減少 14.0 分；上場 15.8 分鐘（之前平均 25.7 分鐘），投籃 3/11。此提示也可能受上場時間或對手影響。"
+            ]
+          ],
+          "lineups": [],
+          "keyPlayers": [],
+          "playerChanges": [
+            {
+              "name": "Cole Anthony",
+              "team": "Melbourne United",
+              "points": 9,
+              "average": 23.0,
+              "delta": -14.0,
+              "minutes": 15.85,
+              "previousMinutes": 25.7,
+              "fgm": 3,
+              "fga": 11
+            }
+          ],
+          "quality": "資料驗證限制：事件時間倒退 68、出手球員不在重建陣容 12、陣容不明的得分事件 12、陣容人數不足的秒數 126、缺少事件時間 1；受影響指標停止判定。"
+        },
         {
           "league": "nbl",
           "id": "379201a1-58ad-11f1-a7bf-ede76c1d904d",
@@ -41226,647 +41926,9 @@
             }
           ],
           "quality": "資料驗證限制：事件時間倒退 34、出手球員不在重建陣容 6、缺少事件時間 3；受影響指標停止判定。"
-        },
-        {
-          "league": "nbl",
-          "id": "377fd891-58ad-11f1-a6fa-c1b6941c6419",
-          "date": "2026-12-24",
-          "home": "Adelaide 36ers",
-          "away": "Perth Wildcats",
-          "score": [
-            103,
-            96
-          ],
-          "source": "https://schedule.nbl.com.au/match?league=NBL&match=377fd891-58ad-11f1-a6fa-c1b6941c6419&year=2026&season=67d4a190-40bc-4bfb-a9a2-11bd0b93f020",
-          "time": "16:00",
-          "complete": true,
-          "season": "2026–27",
-          "competition": "澳洲 NBL",
-          "periodSeconds": 600,
-          "homeId": "3164912c-7e74-463b-8fc3-5f7d45edfcc6",
-          "awayId": "bc5327d5-322e-4796-b103-4c3b63869edb",
-          "statsSource": "https://schedule.nbl.com.au/api/calendar/match?match=377fd891-58ad-11f1-a6fa-c1b6941c6419&league=NBL",
-          "stats": {
-            "home": {
-              "points": 103,
-              "fgm": 37,
-              "fga": 69,
-              "turnovers": 9,
-              "ftm": 18,
-              "fta": 23,
-              "seconds": 12000.0,
-              "assists": 26,
-              "rebounds": 39,
-              "steals": 6,
-              "blocks": 1,
-              "three_made": 11,
-              "three_attempted": 25,
-              "offensive_rebounds": 14,
-              "defensive_rebounds": 25
-            },
-            "away": {
-              "points": 96,
-              "fgm": 33,
-              "fga": 69,
-              "turnovers": 8,
-              "ftm": 18,
-              "fta": 23,
-              "seconds": 12000.0,
-              "assists": 24,
-              "rebounds": 32,
-              "steals": 3,
-              "blocks": 1,
-              "three_made": 12,
-              "three_attempted": 36,
-              "offensive_rebounds": 12,
-              "defensive_rebounds": 20
-            }
-          },
-          "pbpSource": "https://schedule.nbl.com.au/api/calendar/match?match=377fd891-58ad-11f1-a6fa-c1b6941c6419&league=NBL",
-          "advanced": {
-            "players": [
-              {
-                "id": "7619d3ea-410d-11f0-9235-2902fc2f936f",
-                "side": "away",
-                "name": "Elijah Pepper",
-                "seconds": 2067,
-                "points": 43,
-                "usg": 30.173752300681972,
-                "eff": 41,
-                "assists": 2,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "a00f4f8c-b251-11f1-b4b9-31c76f623538",
-                "side": "away",
-                "name": "Brandon Knight",
-                "seconds": 1657,
-                "points": 16,
-                "usg": 29.526626333561094,
-                "eff": 16,
-                "assists": 8,
-                "turnovers": 2,
-                "ast_to": 4.0,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "29f9e9a8-530e-11f0-a8c0-5be4c4667c94",
-                "side": "away",
-                "name": "Cameron Huefner",
-                "seconds": 995,
-                "points": 4,
-                "usg": 24.5857386104074,
-                "eff": 0,
-                "assists": 0,
-                "turnovers": 1,
-                "ast_to": 0.0,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "07da01f9-95e4-11f1-b6a0-1bf0b0404eee",
-                "side": "away",
-                "name": "Anthony Dell'Orso",
-                "seconds": 1462,
-                "points": 11,
-                "usg": 24.269557909652423,
-                "eff": 10,
-                "assists": 1,
-                "turnovers": 2,
-                "ast_to": 0.5,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "75f4d047-410d-11f0-92f1-2902fc2f936f",
-                "side": "away",
-                "name": "Kristian Doolittle",
-                "seconds": 2295,
-                "points": 7,
-                "usg": 14.116206629575611,
-                "eff": 12,
-                "assists": 5,
-                "turnovers": 1,
-                "ast_to": 5.0,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "f6574bd8-814f-11f0-9264-8be23e86e08f",
-                "side": "away",
-                "name": "Jaron Rillie",
-                "seconds": 1807,
-                "points": 10,
-                "usg": 12.68406762193551,
-                "eff": 16,
-                "assists": 5,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "2c284d9b-410d-11f0-adf3-975350631782",
-                "side": "away",
-                "name": "Angus Brandt",
-                "seconds": 634,
-                "points": 0,
-                "usg": 8.690286866369458,
-                "eff": 3,
-                "assists": 1,
-                "turnovers": 2,
-                "ast_to": 0.5,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "cb25127e-410c-11f0-85e6-83bd190b7a87",
-                "side": "away",
-                "name": "Jesse Wagstaff",
-                "seconds": 947,
-                "points": 5,
-                "usg": 8.37791372494262,
-                "eff": 7,
-                "assists": 2,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "763e9009-410d-11f0-a7ce-2902fc2f936f",
-                "side": "away",
-                "name": "Alex Higgins-Titsha",
-                "seconds": 136,
-                "points": 0,
-                "usg": 0.0,
-                "eff": 0,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "5000dcdc-410d-11f0-87be-9dbbf7342624",
-                "side": "home",
-                "name": "Bryce Cotton",
-                "seconds": 2388,
-                "points": 22,
-                "usg": 24.68082582681907,
-                "eff": 25,
-                "assists": 11,
-                "turnovers": 3,
-                "ast_to": 3.6666666666666665,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
-                "side": "home",
-                "name": "Nick Rakocevic",
-                "seconds": 1967,
-                "points": 21,
-                "usg": 22.264781514138985,
-                "eff": 33,
-                "assists": 6,
-                "turnovers": 1,
-                "ast_to": 6.0,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
-                "side": "home",
-                "name": "John Jenkins III",
-                "seconds": 2329,
-                "points": 23,
-                "usg": 19.73966177118637,
-                "eff": 23,
-                "assists": 4,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "516ccd9a-410d-11f0-b7aa-9dbbf7342624",
-                "side": "home",
-                "name": "Isaac White",
-                "seconds": 1924,
-                "points": 21,
-                "usg": 19.47825824357826,
-                "eff": 17,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "75ac7795-410d-11f0-a812-2902fc2f936f",
-                "side": "home",
-                "name": "Zylan Cheatham",
-                "seconds": 1583,
-                "points": 10,
-                "usg": 18.512629507399456,
-                "eff": 15,
-                "assists": 3,
-                "turnovers": 4,
-                "ast_to": 0.75,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "50fe6371-410d-11f0-8a18-9dbbf7342624",
-                "side": "home",
-                "name": "Bul Kuol",
-                "seconds": 1251,
-                "points": 6,
-                "usg": 15.239737397553585,
-                "eff": 8,
-                "assists": 2,
-                "turnovers": 1,
-                "ast_to": 2.0,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "75eadf37-410d-11f0-96ca-2902fc2f936f",
-                "side": "home",
-                "name": "Jacob Rigoni",
-                "seconds": 442,
-                "points": 0,
-                "usg": 12.323795400348763,
-                "eff": -2,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "6bc38120-410d-11f0-b42d-9dbbf7342624",
-                "side": "home",
-                "name": "Mangok Mathiang",
-                "seconds": 42,
-                "points": 0,
-                "usg": 0.0,
-                "eff": 0,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "759e798b-410d-11f0-9f57-2902fc2f936f",
-                "side": "home",
-                "name": "Harvey White",
-                "seconds": 12,
-                "points": 0,
-                "usg": 0.0,
-                "eff": 0,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              },
-              {
-                "id": "c658f351-75cc-11f1-9795-d1fdb3712424",
-                "side": "home",
-                "name": "Deonte Williams",
-                "seconds": 62,
-                "points": 0,
-                "usg": 0.0,
-                "eff": 0,
-                "assists": 0,
-                "turnovers": 0,
-                "ast_to": null,
-                "potential_assists": null,
-                "passes_made": null,
-                "passes_received": null,
-                "secondary_assists": null,
-                "vorp": null
-              }
-            ],
-            "benchmark": {
-              "id": "7619d3ea-410d-11f0-9235-2902fc2f936f",
-              "side": "away",
-              "name": "Elijah Pepper",
-              "seconds": 2067,
-              "points": 43,
-              "usg": 30.173752300681972,
-              "eff": 41,
-              "assists": 2,
-              "turnovers": 0,
-              "ast_to": null,
-              "potential_assists": null,
-              "passes_made": null,
-              "passes_received": null,
-              "secondary_assists": null,
-              "vorp": null
-            },
-            "observation": {
-              "teams": {
-                "home": {
-                  "ts": 65.09100101112234,
-                  "fta_rate": 33.333333333333336,
-                  "assisted_fg_pct": 70.27027027027027,
-                  "ft_points_pct": 17.475728155339805,
-                  "efg": 61.594202898550726,
-                  "three_attempt_pct": 36.231884057971016,
-                  "three_points_pct": 32.03883495145631,
-                  "oreb_pct": 41.1764705882353,
-                  "dreb_pct": 67.56756756756756,
-                  "paint_points": null,
-                  "second_chance_points": null,
-                  "fast_break_points": null,
-                  "off_rating_est": 138.03269900830875,
-                  "tov_pct_est": 12.061109622085231,
-                  "source_counts": {
-                    "points": 103,
-                    "fgm": 37,
-                    "fga": 69,
-                    "three_made": 11,
-                    "three_attempted": 25,
-                    "ftm": 18,
-                    "fta": 23,
-                    "assists": 26,
-                    "turnovers": 9,
-                    "offensive_rebounds": 14,
-                    "defensive_rebounds": 25
-                  }
-                },
-                "away": {
-                  "ts": 60.66734074823053,
-                  "fta_rate": 33.333333333333336,
-                  "assisted_fg_pct": 72.72727272727273,
-                  "ft_points_pct": 18.75,
-                  "efg": 56.52173913043478,
-                  "three_attempt_pct": 52.17391304347826,
-                  "three_points_pct": 37.5,
-                  "oreb_pct": 32.432432432432435,
-                  "dreb_pct": 58.8235294117647,
-                  "paint_points": null,
-                  "second_chance_points": null,
-                  "fast_break_points": null,
-                  "off_rating_est": 128.65183596890913,
-                  "tov_pct_est": 10.720986330742427,
-                  "source_counts": {
-                    "points": 96,
-                    "fgm": 33,
-                    "fga": 69,
-                    "three_made": 12,
-                    "three_attempted": 36,
-                    "ftm": 18,
-                    "fta": 23,
-                    "assists": 24,
-                    "turnovers": 8,
-                    "offensive_rebounds": 12,
-                    "defensive_rebounds": 20
-                  }
-                }
-              },
-              "possessions_est": 74.62,
-              "regulation_minutes": 40.0,
-              "warnings": [],
-              "method": "回合為雙方(FGA−ORB＋TOV＋0.44×FTA)平均估計；不是官方逐回合或追蹤數據。TS%同樣使用0.44估計係數。"
-            },
-            "benchmark_method": "本場 EFF 最高且至少上場十分鐘的球員；EFF 是傳統綜合效率，不是整體能力排名。",
-            "tracking_status": "官網逐球沒有完整的傳球者、接球者與傳球鏈，潛在助攻、傳出／接球次數及次級助攻尚不可計算；不以助攻次數代替。",
-            "vorp_status": "尚無適用 TPBL、P+、B.LEAGUE 且完成驗證的 BPM 模型、替補基準與完整賽季球權資料，暫不計算 VORP；不把單場正負值當作 BPM。",
-            "ato": {
-              "records": [
-                {
-                  "period": 2,
-                  "timeout_sec": 536,
-                  "timeout_side": "away",
-                  "offense": "away",
-                  "defense": "home",
-                  "points": 3,
-                  "turnovers": 0,
-                  "finisher": "7619d3ea-410d-11f0-9235-2902fc2f936f",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 2,
-                  "timeout_sec": 488,
-                  "timeout_side": "home",
-                  "offense": "away",
-                  "defense": "home",
-                  "points": 3,
-                  "turnovers": 0,
-                  "finisher": "cb25127e-410c-11f0-85e6-83bd190b7a87",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 2,
-                  "timeout_sec": 324,
-                  "timeout_side": "away",
-                  "offense": "away",
-                  "defense": "home",
-                  "points": 0,
-                  "turnovers": 1,
-                  "finisher": "a00f4f8c-b251-11f1-b4b9-31c76f623538",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 2,
-                  "timeout_sec": 360,
-                  "timeout_side": "home",
-                  "offense": null,
-                  "defense": null,
-                  "points": 0,
-                  "turnovers": 0,
-                  "finisher": null,
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 3,
-                  "timeout_sec": 256,
-                  "timeout_side": "home",
-                  "offense": "home",
-                  "defense": "away",
-                  "points": 2,
-                  "turnovers": 0,
-                  "finisher": "aa0319fe-9a80-11f0-b3c8-412517d7cfd1",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 4,
-                  "timeout_sec": 449,
-                  "timeout_side": "away",
-                  "offense": "away",
-                  "defense": "home",
-                  "points": 2,
-                  "turnovers": 0,
-                  "finisher": "7619d3ea-410d-11f0-9235-2902fc2f936f",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 4,
-                  "timeout_sec": 172,
-                  "timeout_side": "away",
-                  "offense": "home",
-                  "defense": "away",
-                  "points": 3,
-                  "turnovers": 0,
-                  "finisher": "38c500ec-f10b-11f0-8aaf-db8065a34bd1",
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                },
-                {
-                  "period": 4,
-                  "timeout_sec": 136,
-                  "timeout_side": "away",
-                  "offense": null,
-                  "defense": null,
-                  "points": 0,
-                  "turnovers": 0,
-                  "finisher": null,
-                  "inbounder": null,
-                  "receiver": null,
-                  "eligible": false,
-                  "exclusion": "逐球得分、時間或失誤驗證不足"
-                }
-              ],
-              "summary": [
-                {
-                  "side": "home",
-                  "attack_n": 0,
-                  "attack_success": 0,
-                  "defense_n": 0,
-                  "defense_success": 0,
-                  "points": 0,
-                  "turnovers": 0
-                },
-                {
-                  "side": "away",
-                  "attack_n": 0,
-                  "attack_success": 0,
-                  "defense_n": 0,
-                  "defense_success": 0,
-                  "points": 0,
-                  "turnovers": 0
-                }
-              ],
-              "excluded": 8,
-              "total": 8
-            }
-          },
-          "analysis": [
-            [
-              "第四節最後五分鐘的關鍵球員",
-              "逐球資料或比分驗證不足，暫不判定。"
-            ],
-            [
-              "五人組合與個人近三場",
-              "尚無至少兩組共同上場四分鐘、且通過完整換人與比分驗證的五人組合。"
-            ],
-            [
-              "球員特殊變化提示",
-              "Elijah Pepper 本場 43 分，較之前三場平均 20.0 分增加 23.0 分；上場 34.5 分鐘（之前平均 30.7 分鐘），投籃 15/20。此提示也可能受上場時間或對手影響。"
-            ]
-          ],
-          "lineups": [],
-          "keyPlayers": [],
-          "playerChanges": [
-            {
-              "name": "Elijah Pepper",
-              "team": "Perth Wildcats",
-              "points": 43,
-              "average": 20.0,
-              "delta": 23.0,
-              "minutes": 34.45,
-              "previousMinutes": 30.7,
-              "fgm": 15,
-              "fga": 20
-            }
-          ],
-          "quality": "資料驗證限制：事件時間倒退 39、出手球員不在重建陣容 6、缺少事件時間 2；受影響指標停止判定。"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     }
   ],
   "news": [
@@ -41875,41 +41937,41 @@
       "source": "https://www.easl.basketball/news",
       "items": [
         {
+          "title": "GAME PREVIEW: Macau Hou Chon Looking For Upset vs Busan KCC Egis (Group B: December 29, 2026)",
+          "url": "https://www.easl.basketball/news/game-preview-macau-hou-chon-looking-for-upset-vs-busan-kcc-egis-group-b-december-29-2026"
+        },
+        {
           "title": "GAME RECAP: Hong Kong Eastern Hold Off Taoyuan Pauian Pilots, Claim 82-74 Home Victory",
           "url": "https://www.easl.basketball/news/game-recap-hong-kong-eastern-hold-off-taoyuan-pauian-pilots-claim-82-74-home-victory"
         },
         {
           "title": "GAME RECAP: Ryukyu Golden Kings Get Their Revenge, Fend Off Hong Kong Eastern",
           "url": "https://www.easl.basketball/news/game-recap-ryukyu-golden-kings-get-their-revenge-fend-off-hong-kong-eastern"
-        },
-        {
-          "title": "GAME RECAP: Alvark Tokyo Pulls Away Late to Overcome Spirited South Gobi Broncos",
-          "url": "https://www.easl.basketball/news/game-recap-alvark-tokyo-pulls-away-late-to-overcome-spirited-south-gobi-broncos"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     },
     {
       "name": "CBA",
       "source": "https://www.cbaleague.com/#/news",
       "items": [
         {
-          "title": "CBA常规赛数据前瞻：江苏肯帝亚VS新疆广汇能源（12月29日）",
-          "url": "https://www.cbaleague.com/#/news/detail/e81937619e",
-          "date": "2026-12-28"
+          "title": "CBA常规赛数据前瞻：青岛崂山啤酒VS上海久事（12月30日）",
+          "url": "https://www.cbaleague.com/#/news/detail/1f70b8b5c5",
+          "date": "2026-12-29"
         },
         {
-          "title": "CBA常规赛数据前瞻：深圳马可波罗VS宁波町渥（12月29日）",
-          "url": "https://www.cbaleague.com/#/news/detail/110590a836",
-          "date": "2026-12-28"
+          "title": "CBA常规赛数据前瞻：山西汾酒VS北京控股（12月30日）",
+          "url": "https://www.cbaleague.com/#/news/detail/08af6fd55e",
+          "date": "2026-12-29"
         },
         {
-          "title": "CBA常规赛数据前瞻：北京控股VS广东东阳光（12月28日）",
-          "url": "https://www.cbaleague.com/#/news/detail/11bbf74746",
-          "date": "2026-12-27"
+          "title": "CBA常规赛数据前瞻：四川锦城VS山东高速（12月30日）",
+          "url": "https://www.cbaleague.com/#/news/detail/31e99bcb6d",
+          "date": "2026-12-29"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     },
     {
       "name": "FIBA 亞洲賽事",
@@ -41928,7 +41990,7 @@
           "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-asian-qualifiers/news/2027-wcq-asia-november-29-game-center"
         }
       ],
-      "lastSuccess": "2026-12-29T08:00:34+08:00"
+      "lastSuccess": "2026-12-30T05:40:28+08:00"
     }
   ],
   "guides": [
@@ -42138,14 +42200,14 @@
         "Tasmania JackJumpers"
       ],
       "players": [
-        "Taine Murray",
-        "Tyrell Harrison",
-        "Billy McRae",
-        "Max Mackinnon",
-        "Jaylin Williams",
-        "Lat Mayen",
-        "Nate Hinton",
-        "Joshua Duach"
+        "Peitok Machar",
+        "Torrey Craig",
+        "Makuach Maluach",
+        "Lachlan Bofinger",
+        "Kendric Davis",
+        "Mawot Mag",
+        "Xavier Cooks",
+        "Andrew Carr"
       ]
     },
     {
@@ -42168,11 +42230,13 @@
     }
   ],
   "errors": [
-    "cba:100110595",
+    "cba:100110605",
+    "cba:100110603",
     "cba:100110597",
     "cba:100110592",
     "cba:100110587",
-    "cba:100110581",
-    "cba:100110578"
+    "cba:100110595",
+    "cba:100110578",
+    "cba:100110581"
   ]
 }
